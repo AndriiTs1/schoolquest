@@ -1,0 +1,448 @@
+{
+  "subject": "natura",
+  "title": "Natura e Ambiente",
+  "icon": "🌿",
+  "color": "#16a34a",
+  "lessons": [
+    {
+      "id": "nat-l1",
+      "missionId": "nat-mission-1",
+      "title": "Le piante",
+      "icon": "🌱",
+      "objective": "Imparo le parti delle piante",
+      "xp": 40,
+      "reward": { "stars": 12, "badge": "Botanica in erba" },
+      "exercises": [
+        {
+          "id": "nat-l1-e1",
+          "type": "quiz",
+          "question": "Quale parte della pianta assorbe l'acqua dal terreno?",
+          "options": ["radice", "foglia", "fiore", "fusto"],
+          "correct": 0,
+          "topic": "Parti della pianta"
+        },
+        {
+          "id": "nat-l1-e2",
+          "type": "quiz",
+          "question": "In quale parte della pianta avviene la fotosintesi?",
+          "options": ["radice", "fusto", "foglia", "seme"],
+          "correct": 2,
+          "topic": "Fotosintesi"
+        },
+        {
+          "id": "nat-l1-e3",
+          "type": "quiz",
+          "question": "Qual è la funzione del fusto?",
+          "options": ["Produrre semi", "Assorbire acqua", "Sostenere la pianta e trasportare linfa", "Catturare la luce solare"],
+          "correct": 2,
+          "topic": "Parti della pianta"
+        },
+        {
+          "id": "nat-l1-e4",
+          "type": "quiz",
+          "question": "Come si chiama il processo con cui le piante producono cibo usando la luce del sole?",
+          "options": ["respirazione", "fotosintesi", "evaporazione", "germinazione"],
+          "correct": 1,
+          "topic": "Fotosintesi"
+        },
+        {
+          "id": "nat-l1-e5",
+          "type": "quiz",
+          "question": "Quale parte della pianta contiene i semi e serve per la riproduzione?",
+          "options": ["foglia", "radice", "fusto", "fiore"],
+          "correct": 3,
+          "topic": "Riproduzione delle piante"
+        },
+        {
+          "id": "nat-l1-e6",
+          "type": "flashcard",
+          "front": "Radice",
+          "back": "La radice cresce sotto terra. Serve ad assorbire l'acqua e i sali minerali dal terreno e a tenere la pianta ancorata al suolo.",
+          "topic": "Parti della pianta"
+        },
+        {
+          "id": "nat-l1-e7",
+          "type": "flashcard",
+          "front": "Foglia",
+          "back": "La foglia è la 'fabbrica' della pianta. Cattura la luce del sole e, con l'acqua e l'anidride carbonica, produce il cibo (fotosintesi). Rilascia anche ossigeno!",
+          "topic": "Fotosintesi"
+        },
+        {
+          "id": "nat-l1-e8",
+          "type": "flashcard",
+          "front": "Fusto",
+          "back": "Il fusto sostiene la pianta e trasporta l'acqua e i sali minerali dalle radici alle foglie (linfa grezza) e il cibo prodotto dalle foglie al resto della pianta (linfa elaborata).",
+          "topic": "Parti della pianta"
+        },
+        {
+          "id": "nat-l1-e9",
+          "type": "typing",
+          "question": "Come si chiama la parte della pianta che cresce sotto terra e assorbe l'acqua?",
+          "answer": "radice",
+          "topic": "Parti della pianta"
+        },
+        {
+          "id": "nat-l1-e10",
+          "type": "typing",
+          "question": "Come si chiama il processo con cui le piante producono il proprio cibo usando la luce solare?",
+          "answer": "fotosintesi",
+          "hint": "La parola inizia con 'foto' (che significa luce)",
+          "topic": "Fotosintesi"
+        }
+      ]
+    },
+    {
+      "id": "nat-l2",
+      "missionId": "nat-mission-2",
+      "title": "Gli animali vertebrati",
+      "icon": "🦁",
+      "objective": "Conosco i gruppi degli animali vertebrati",
+      "xp": 45,
+      "reward": { "stars": 14, "badge": "Piccola zoologa" },
+      "exercises": [
+        {
+          "id": "nat-l2-e1",
+          "type": "quiz",
+          "question": "A quale gruppo appartiene il cane?",
+          "options": ["rettile", "anfibio", "mammifero", "uccello"],
+          "correct": 2,
+          "topic": "Mammiferi"
+        },
+        {
+          "id": "nat-l2-e2",
+          "type": "quiz",
+          "question": "A quale gruppo appartiene il passero?",
+          "options": ["mammifero", "uccello", "pesce", "rettile"],
+          "correct": 1,
+          "topic": "Uccelli"
+        },
+        {
+          "id": "nat-l2-e3",
+          "type": "quiz",
+          "question": "A quale gruppo appartiene la rana?",
+          "options": ["pesce", "rettile", "anfibio", "mammifero"],
+          "correct": 2,
+          "topic": "Anfibi"
+        },
+        {
+          "id": "nat-l2-e4",
+          "type": "quiz",
+          "question": "Qual è la caratteristica principale dei mammiferi?",
+          "options": ["Depongono uova", "Hanno le pinne", "Allattano i piccoli", "Vivono solo in acqua"],
+          "correct": 2,
+          "topic": "Mammiferi"
+        },
+        {
+          "id": "nat-l2-e5",
+          "type": "quiz",
+          "question": "A quale gruppo appartiene il serpente?",
+          "options": ["anfibio", "rettile", "pesce", "uccello"],
+          "correct": 1,
+          "topic": "Rettili"
+        },
+        {
+          "id": "nat-l2-e6",
+          "type": "quiz",
+          "question": "Quale di questi animali è un pesce?",
+          "options": ["balena", "delfino", "salmone", "pinguino"],
+          "correct": 2,
+          "topic": "Pesci"
+        },
+        {
+          "id": "nat-l2-e7",
+          "type": "flashcard",
+          "front": "Mammiferi",
+          "back": "I mammiferi hanno il corpo coperto di pelo, sono a sangue caldo, partoriscono piccoli vivi e li allattano. Esempi: cane, gatto, mucca, balena, pipistrello.",
+          "topic": "Mammiferi"
+        },
+        {
+          "id": "nat-l2-e8",
+          "type": "flashcard",
+          "front": "Rettili e Anfibi",
+          "back": "Rettili: corpo coperto di squame, sangue freddo, depongono uova (lucertola, serpente, coccodrillo). Anfibi: da piccoli vivono in acqua, da adulti anche sulla terra (rana, salamandra).",
+          "topic": "Rettili e Anfibi"
+        },
+        {
+          "id": "nat-l2-e9",
+          "type": "typing",
+          "question": "A quale gruppo di vertebrati appartiene la balena? (un solo termine)",
+          "answer": "mammifero",
+          "hint": "Anche se vive in acqua, allatta i suoi piccoli",
+          "topic": "Mammiferi"
+        },
+        {
+          "id": "nat-l2-e10",
+          "type": "typing",
+          "question": "Come si chiama il gruppo degli animali vertebrati che comprende la lucertola e il coccodrillo?",
+          "answer": "rettili",
+          "hint": "Hanno le squame e sangue freddo",
+          "topic": "Rettili"
+        }
+      ]
+    },
+    {
+      "id": "nat-l3",
+      "missionId": "nat-mission-3",
+      "title": "Il ciclo dell'acqua",
+      "icon": "💧",
+      "objective": "Capisco il ciclo dell'acqua",
+      "xp": 45,
+      "reward": { "stars": 14, "badge": "Esperta dell'acqua" },
+      "exercises": [
+        {
+          "id": "nat-l3-e1",
+          "type": "quiz",
+          "question": "Come si chiama il processo per cui l'acqua del mare si trasforma in vapore acqueo?",
+          "options": ["condensazione", "precipitazione", "evaporazione", "infiltrazione"],
+          "correct": 2,
+          "topic": "Evaporazione"
+        },
+        {
+          "id": "nat-l3-e2",
+          "type": "quiz",
+          "question": "Cosa succede durante la condensazione?",
+          "options": ["L'acqua evapora dal mare", "Il vapore acqueo si raffredda e forma le nuvole", "La pioggia cade al suolo", "L'acqua scorre nei fiumi"],
+          "correct": 1,
+          "topic": "Condensazione"
+        },
+        {
+          "id": "nat-l3-e3",
+          "type": "quiz",
+          "question": "Che cos'è la precipitazione?",
+          "options": ["L'acqua che evapora", "La formazione di nuvole", "La caduta dell'acqua sotto forma di pioggia, neve o grandine", "L'acqua che si infiltra nel terreno"],
+          "correct": 2,
+          "topic": "Precipitazione"
+        },
+        {
+          "id": "nat-l3-e4",
+          "type": "quiz",
+          "question": "Qual è il primo passo del ciclo dell'acqua?",
+          "options": ["la precipitazione", "la condensazione", "l'evaporazione", "il ruscellamento"],
+          "correct": 2,
+          "topic": "Ciclo dell'acqua"
+        },
+        {
+          "id": "nat-l3-e5",
+          "type": "quiz",
+          "question": "Da dove evapora principalmente l'acqua che alimenta il ciclo dell'acqua?",
+          "options": ["dai ghiacciai", "dal suolo", "dai mari e dagli oceani", "dalle piante"],
+          "correct": 2,
+          "topic": "Evaporazione"
+        },
+        {
+          "id": "nat-l3-e6",
+          "type": "flashcard",
+          "front": "Evaporazione",
+          "back": "Il sole scalda l'acqua di mari, laghi e fiumi. L'acqua si trasforma in vapore acqueo invisibile che sale in aria. È il primo passo del ciclo.",
+          "topic": "Evaporazione"
+        },
+        {
+          "id": "nat-l3-e7",
+          "type": "flashcard",
+          "front": "Condensazione → Precipitazione",
+          "back": "Il vapore sale in alto dove fa freddo e si condensa formando le nuvole. Quando le gocce diventano pesanti, cadono come pioggia, neve o grandine (precipitazione).",
+          "topic": "Ciclo dell'acqua"
+        },
+        {
+          "id": "nat-l3-e8",
+          "type": "flashcard",
+          "front": "Il ciclo dell'acqua",
+          "back": "Il ciclo dell'acqua non finisce mai: evaporazione → condensazione → precipitazione → ruscellamento (l'acqua torna al mare nei fiumi) → di nuovo evaporazione...",
+          "topic": "Ciclo dell'acqua"
+        },
+        {
+          "id": "nat-l3-e9",
+          "type": "typing",
+          "question": "Come si chiama il processo per cui il vapore acqueo si raffredda e forma le nuvole?",
+          "answer": "condensazione",
+          "hint": "La parola deriva da 'condensare' (addensare)",
+          "topic": "Condensazione"
+        },
+        {
+          "id": "nat-l3-e10",
+          "type": "typing",
+          "question": "Come si chiama la caduta dell'acqua dal cielo sotto forma di pioggia o neve?",
+          "answer": "precipitazione",
+          "hint": "La parola inizia con 'prec...'",
+          "topic": "Precipitazione"
+        }
+      ]
+    },
+    {
+      "id": "nat-l4",
+      "missionId": "nat-mission-4",
+      "title": "Le stagioni",
+      "icon": "🌸",
+      "objective": "Conosco le caratteristiche delle stagioni",
+      "xp": 50,
+      "reward": { "stars": 16, "badge": "Osservatrice delle stagioni" },
+      "exercises": [
+        {
+          "id": "nat-l4-e1",
+          "type": "quiz",
+          "question": "In quale stagione fioriscono i fiori e si allungano le giornate?",
+          "options": ["estate", "autunno", "inverno", "primavera"],
+          "correct": 3,
+          "topic": "Primavera"
+        },
+        {
+          "id": "nat-l4-e2",
+          "type": "quiz",
+          "question": "In quale stagione le foglie diventano gialle e cadono dagli alberi?",
+          "options": ["primavera", "estate", "autunno", "inverno"],
+          "correct": 2,
+          "topic": "Autunno"
+        },
+        {
+          "id": "nat-l4-e3",
+          "type": "quiz",
+          "question": "In quale stagione fa più caldo e le giornate sono più lunghe?",
+          "options": ["primavera", "estate", "autunno", "inverno"],
+          "correct": 1,
+          "topic": "Estate"
+        },
+        {
+          "id": "nat-l4-e4",
+          "type": "quiz",
+          "question": "Quale stagione segue l'autunno?",
+          "options": ["primavera", "estate", "inverno", "autunno"],
+          "correct": 2,
+          "topic": "Stagioni"
+        },
+        {
+          "id": "nat-l4-e5",
+          "type": "quiz",
+          "question": "In quale stagione può nevicare e le giornate sono le più corte?",
+          "options": ["primavera", "estate", "autunno", "inverno"],
+          "correct": 3,
+          "topic": "Inverno"
+        },
+        {
+          "id": "nat-l4-e6",
+          "type": "quiz",
+          "question": "Quante stagioni ha l'anno?",
+          "options": ["2", "3", "4", "12"],
+          "correct": 2,
+          "topic": "Stagioni"
+        },
+        {
+          "id": "nat-l4-e7",
+          "type": "flashcard",
+          "front": "Primavera ed Estate",
+          "back": "Primavera (marzo-maggio): fiori, animali che nascono, temperature miti. Estate (giugno-agosto): molto caldo, giornate lunghissime, frutta matura.",
+          "topic": "Stagioni"
+        },
+        {
+          "id": "nat-l4-e8",
+          "type": "flashcard",
+          "front": "Autunno e Inverno",
+          "back": "Autunno (settembre-novembre): foglie che cadono, freschezza, raccolta dei funghi. Inverno (dicembre-febbraio): freddo, neve, giornate corte, animali in letargo.",
+          "topic": "Stagioni"
+        },
+        {
+          "id": "nat-l4-e9",
+          "type": "typing",
+          "question": "Come si chiama la stagione in cui le foglie cadono dagli alberi?",
+          "answer": "autunno",
+          "topic": "Autunno"
+        },
+        {
+          "id": "nat-l4-e10",
+          "type": "typing",
+          "question": "Come si chiama la stagione più calda dell'anno?",
+          "answer": "estate",
+          "topic": "Estate"
+        }
+      ]
+    },
+    {
+      "id": "nat-l5",
+      "missionId": "nat-mission-5",
+      "title": "I cinque sensi",
+      "icon": "👁️",
+      "objective": "Conosco i cinque sensi e i loro organi",
+      "xp": 50,
+      "reward": { "stars": 16, "badge": "Esploratrice dei sensi" },
+      "exercises": [
+        {
+          "id": "nat-l5-e1",
+          "type": "quiz",
+          "question": "Qual è l'organo del senso della vista?",
+          "options": ["naso", "orecchio", "occhio", "lingua"],
+          "correct": 2,
+          "topic": "Cinque sensi"
+        },
+        {
+          "id": "nat-l5-e2",
+          "type": "quiz",
+          "question": "Con quale organo sentiamo i suoni?",
+          "options": ["occhio", "orecchio", "naso", "pelle"],
+          "correct": 1,
+          "topic": "Udito"
+        },
+        {
+          "id": "nat-l5-e3",
+          "type": "quiz",
+          "question": "Qual è l'organo del senso del gusto?",
+          "options": ["naso", "pelle", "occhio", "lingua"],
+          "correct": 3,
+          "topic": "Gusto"
+        },
+        {
+          "id": "nat-l5-e4",
+          "type": "quiz",
+          "question": "Con quale organo percepiamo il caldo, il freddo e il dolore?",
+          "options": ["lingua", "naso", "pelle", "orecchio"],
+          "correct": 2,
+          "topic": "Tatto"
+        },
+        {
+          "id": "nat-l5-e5",
+          "type": "quiz",
+          "question": "Quale senso ci permette di riconoscere il profumo dei fiori?",
+          "options": ["gusto", "tatto", "olfatto", "udito"],
+          "correct": 2,
+          "topic": "Olfatto"
+        },
+        {
+          "id": "nat-l5-e6",
+          "type": "quiz",
+          "question": "Quanti sono i sensi?",
+          "options": ["3", "4", "5", "6"],
+          "correct": 2,
+          "topic": "Cinque sensi"
+        },
+        {
+          "id": "nat-l5-e7",
+          "type": "flashcard",
+          "front": "Vista e Udito",
+          "back": "Vista → occhi (percepiamo colori, forme, dimensioni). Udito → orecchi (percepiamo suoni, musica, voci).",
+          "topic": "Cinque sensi"
+        },
+        {
+          "id": "nat-l5-e8",
+          "type": "flashcard",
+          "front": "Olfatto, Gusto e Tatto",
+          "back": "Olfatto → naso (odori e profumi). Gusto → lingua (dolce, salato, amaro, acido). Tatto → pelle (caldo, freddo, liscio, ruvido, dolore).",
+          "topic": "Cinque sensi"
+        },
+        {
+          "id": "nat-l5-e9",
+          "type": "typing",
+          "question": "Come si chiama il senso che usiamo con il naso per riconoscere gli odori?",
+          "answer": "olfatto",
+          "hint": "La parola inizia con 'ol...'",
+          "topic": "Olfatto"
+        },
+        {
+          "id": "nat-l5-e10",
+          "type": "typing",
+          "question": "Come si chiama il senso che usiamo con la pelle per sentire caldo e freddo?",
+          "answer": "tatto",
+          "hint": "La parola inizia con 'ta...'",
+          "topic": "Tatto"
+        }
+      ]
+    }
+  ]
+}

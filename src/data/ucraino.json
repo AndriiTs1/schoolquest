@@ -1,0 +1,453 @@
+{
+  "subject": "ucraino",
+  "title": "Ucraino",
+  "icon": "🇺🇦",
+  "color": "#ca8a04",
+  "lessons": [
+    {
+      "id": "ukr-l1",
+      "missionId": "ukr-mission-1",
+      "title": "L'alfabeto ucraino",
+      "icon": "🔤",
+      "objective": "Riconosco le lettere dell'alfabeto ucraino",
+      "xp": 40,
+      "reward": { "stars": 12, "badge": "Scopritrice dell'alfabeto" },
+      "exercises": [
+        {
+          "id": "ukr-l1-e1",
+          "type": "quiz",
+          "question": "Come si pronuncia la lettera ucraina А?",
+          "options": ["a (come in 'alce')", "e (come in 'elefante')", "o (come in 'orso')", "u (come in 'uva')"],
+          "correct": 0,
+          "topic": "Alfabeto cirillico"
+        },
+        {
+          "id": "ukr-l1-e2",
+          "type": "quiz",
+          "question": "Come si pronuncia la lettera ucraina Б?",
+          "options": ["v (come in 'vela')", "b (come in 'bello')", "d (come in 'dado')", "p (come in 'pera')"],
+          "correct": 1,
+          "topic": "Alfabeto cirillico"
+        },
+        {
+          "id": "ukr-l1-e3",
+          "type": "quiz",
+          "question": "Come si pronuncia la lettera ucraina В?",
+          "options": ["b (come in 'bello')", "f (come in 'faro')", "v (come in 'vela')", "m (come in 'mela')"],
+          "correct": 2,
+          "topic": "Alfabeto cirillico"
+        },
+        {
+          "id": "ukr-l1-e4",
+          "type": "quiz",
+          "question": "Come si pronuncia la lettera ucraina Д?",
+          "options": ["n (come in 'naso')", "t (come in 'topo')", "d (come in 'dado')", "g (come in 'gatto')"],
+          "correct": 2,
+          "topic": "Alfabeto cirillico"
+        },
+        {
+          "id": "ukr-l1-e5",
+          "type": "quiz",
+          "question": "Come si pronuncia la lettera ucraina М?",
+          "options": ["n", "m", "b", "v"],
+          "correct": 1,
+          "topic": "Alfabeto cirillico"
+        },
+        {
+          "id": "ukr-l1-e6",
+          "type": "quiz",
+          "question": "Quale lettera ucraina corrisponde alla nostra lettera N?",
+          "options": ["М", "Б", "Н", "Д"],
+          "correct": 2,
+          "topic": "Alfabeto cirillico"
+        },
+        {
+          "id": "ukr-l1-e7",
+          "type": "flashcard",
+          "front": "А, Б, В, Г",
+          "back": "А = a (come 'amico') | Б = b (come 'bambino') | В = v (come 'vino') | Г = h/g (come 'gatto')",
+          "topic": "Alfabeto cirillico"
+        },
+        {
+          "id": "ukr-l1-e8",
+          "type": "flashcard",
+          "front": "Д, Е, М, Н",
+          "back": "Д = d (come 'dado') | Е = e (come 'elefante') | М = m (come 'mela') | Н = n (come 'naso')",
+          "topic": "Alfabeto cirillico"
+        },
+        {
+          "id": "ukr-l1-e9",
+          "type": "typing",
+          "question": "Scrivi la lettera latina corrispondente alla lettera ucraina А",
+          "answer": "a",
+          "hint": "Questa lettera si pronuncia come la 'a' italiana",
+          "topic": "Alfabeto cirillico"
+        },
+        {
+          "id": "ukr-l1-e10",
+          "type": "typing",
+          "question": "Scrivi la lettera latina corrispondente alla lettera ucraina М",
+          "answer": "m",
+          "hint": "Questa lettera si pronuncia come la 'm' italiana",
+          "topic": "Alfabeto cirillico"
+        }
+      ]
+    },
+    {
+      "id": "ukr-l2",
+      "missionId": "ukr-mission-2",
+      "title": "Привіт! I saluti",
+      "icon": "👋",
+      "objective": "Imparo a salutare in ucraino",
+      "xp": 45,
+      "reward": { "stars": 14, "badge": "Amica ucraina" },
+      "exercises": [
+        {
+          "id": "ukr-l2-e1",
+          "type": "quiz",
+          "question": "Cosa significa 'Привіт'?",
+          "options": ["Arrivederci", "Ciao / Salve", "Grazie", "Prego"],
+          "correct": 1,
+          "topic": "Saluti"
+        },
+        {
+          "id": "ukr-l2-e2",
+          "type": "quiz",
+          "question": "Cosa significa 'Бувай'?",
+          "options": ["Buongiorno", "Grazie", "Arrivederci / Ciao (per salutare)", "Come stai?"],
+          "correct": 2,
+          "topic": "Saluti"
+        },
+        {
+          "id": "ukr-l2-e3",
+          "type": "quiz",
+          "question": "Cosa significa 'Дякую'?",
+          "options": ["Prego", "Grazie", "Buonanotte", "Scusa"],
+          "correct": 1,
+          "topic": "Espressioni di cortesia"
+        },
+        {
+          "id": "ukr-l2-e4",
+          "type": "quiz",
+          "question": "Cosa significa 'Будь ласка'?",
+          "options": ["Grazie", "Ciao", "Prego / Per favore", "Mi dispiace"],
+          "correct": 2,
+          "topic": "Espressioni di cortesia"
+        },
+        {
+          "id": "ukr-l2-e5",
+          "type": "quiz",
+          "question": "Come si dice 'Grazie' in ucraino?",
+          "options": ["Привіт", "Бувай", "Будь ласка", "Дякую"],
+          "correct": 3,
+          "topic": "Espressioni di cortesia"
+        },
+        {
+          "id": "ukr-l2-e6",
+          "type": "flashcard",
+          "front": "Привіт",
+          "back": "Ciao / Salve — saluto informale, si usa con gli amici e i bambini",
+          "topic": "Saluti"
+        },
+        {
+          "id": "ukr-l2-e7",
+          "type": "flashcard",
+          "front": "Дякую / Будь ласка",
+          "back": "Дякую = Grazie | Будь ласка = Prego / Per favore",
+          "topic": "Espressioni di cortesia"
+        },
+        {
+          "id": "ukr-l2-e8",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'Привіт' (ciao)",
+          "answer": "pryvit",
+          "hint": "Si pronuncia circa 'pri-vit'",
+          "topic": "Saluti"
+        },
+        {
+          "id": "ukr-l2-e9",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'Дякую' (grazie)",
+          "answer": "dyakuyu",
+          "hint": "Si pronuncia circa 'dya-ku-yu'",
+          "topic": "Espressioni di cortesia"
+        },
+        {
+          "id": "ukr-l2-e10",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'Бувай' (arrivederci)",
+          "answer": "buvaiy",
+          "hint": "Si pronuncia circa 'bu-vai'",
+          "topic": "Saluti"
+        }
+      ]
+    },
+    {
+      "id": "ukr-l3",
+      "missionId": "ukr-mission-3",
+      "title": "I numeri 1-10",
+      "icon": "🔢",
+      "objective": "Conto in ucraino fino a 10",
+      "xp": 45,
+      "reward": { "stars": 14, "badge": "Contatrice ucraina" },
+      "exercises": [
+        {
+          "id": "ukr-l3-e1",
+          "type": "quiz",
+          "question": "Cosa significa 'один'?",
+          "options": ["2", "3", "1", "4"],
+          "correct": 2,
+          "topic": "Numeri 1-10"
+        },
+        {
+          "id": "ukr-l3-e2",
+          "type": "quiz",
+          "question": "Cosa significa 'три'?",
+          "options": ["2", "3", "5", "7"],
+          "correct": 1,
+          "topic": "Numeri 1-10"
+        },
+        {
+          "id": "ukr-l3-e3",
+          "type": "quiz",
+          "question": "Come si dice '5' in ucraino?",
+          "options": ["чотири", "шість", "п'ять", "сім"],
+          "correct": 2,
+          "topic": "Numeri 1-10"
+        },
+        {
+          "id": "ukr-l3-e4",
+          "type": "quiz",
+          "question": "Come si dice '10' in ucraino?",
+          "options": ["дев'ять", "вісім", "десять", "шість"],
+          "correct": 2,
+          "topic": "Numeri 1-10"
+        },
+        {
+          "id": "ukr-l3-e5",
+          "type": "quiz",
+          "question": "Cosa significa 'сім'?",
+          "options": ["6", "7", "8", "9"],
+          "correct": 1,
+          "topic": "Numeri 1-10"
+        },
+        {
+          "id": "ukr-l3-e6",
+          "type": "flashcard",
+          "front": "один, два, три, чотири, п'ять",
+          "back": "один = 1 | два = 2 | три = 3 | чотири = 4 | п'ять = 5",
+          "topic": "Numeri 1-10"
+        },
+        {
+          "id": "ukr-l3-e7",
+          "type": "flashcard",
+          "front": "шість, сім, вісім, дев'ять, десять",
+          "back": "шість = 6 | сім = 7 | вісім = 8 | дев'ять = 9 | десять = 10",
+          "topic": "Numeri 1-10"
+        },
+        {
+          "id": "ukr-l3-e8",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'один' (1)",
+          "answer": "odyn",
+          "hint": "Si pronuncia circa 'o-din'",
+          "topic": "Numeri 1-10"
+        },
+        {
+          "id": "ukr-l3-e9",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'три' (3)",
+          "answer": "try",
+          "hint": "Si pronuncia circa 'tri'",
+          "topic": "Numeri 1-10"
+        },
+        {
+          "id": "ukr-l3-e10",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'десять' (10)",
+          "answer": "desyat",
+          "hint": "Si pronuncia circa 'de-syat'",
+          "topic": "Numeri 1-10"
+        }
+      ]
+    },
+    {
+      "id": "ukr-l4",
+      "missionId": "ukr-mission-4",
+      "title": "I colori",
+      "icon": "🎨",
+      "objective": "Imparo i colori in ucraino",
+      "xp": 50,
+      "reward": { "stars": 16, "badge": "Pittrice ucraina" },
+      "exercises": [
+        {
+          "id": "ukr-l4-e1",
+          "type": "quiz",
+          "question": "Cosa significa 'червоний'?",
+          "options": ["blu", "verde", "rosso", "giallo"],
+          "correct": 2,
+          "topic": "Colori"
+        },
+        {
+          "id": "ukr-l4-e2",
+          "type": "quiz",
+          "question": "Come si dice 'blu' in ucraino?",
+          "options": ["зелений", "синій", "жовтий", "чорний"],
+          "correct": 1,
+          "topic": "Colori"
+        },
+        {
+          "id": "ukr-l4-e3",
+          "type": "quiz",
+          "question": "Cosa significa 'жовтий'?",
+          "options": ["verde", "nero", "bianco", "giallo"],
+          "correct": 3,
+          "topic": "Colori"
+        },
+        {
+          "id": "ukr-l4-e4",
+          "type": "quiz",
+          "question": "Come si dice 'nero' in ucraino?",
+          "options": ["білий", "зелений", "чорний", "червоний"],
+          "correct": 2,
+          "topic": "Colori"
+        },
+        {
+          "id": "ukr-l4-e5",
+          "type": "quiz",
+          "question": "Cosa significa 'білий'?",
+          "options": ["giallo", "bianco", "rosso", "verde"],
+          "correct": 1,
+          "topic": "Colori"
+        },
+        {
+          "id": "ukr-l4-e6",
+          "type": "flashcard",
+          "front": "червоний / синій / зелений",
+          "back": "червоний = rosso | синій = blu | зелений = verde",
+          "topic": "Colori"
+        },
+        {
+          "id": "ukr-l4-e7",
+          "type": "flashcard",
+          "front": "жовтий / чорний / білий",
+          "back": "жовтий = giallo | чорний = nero | білий = bianco",
+          "topic": "Colori"
+        },
+        {
+          "id": "ukr-l4-e8",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'червоний' (rosso)",
+          "answer": "chervonyi",
+          "hint": "Si pronuncia circa 'cher-vo-nyi'",
+          "topic": "Colori"
+        },
+        {
+          "id": "ukr-l4-e9",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'зелений' (verde)",
+          "answer": "zelenyi",
+          "hint": "Si pronuncia circa 'ze-le-nyi'",
+          "topic": "Colori"
+        },
+        {
+          "id": "ukr-l4-e10",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'жовтий' (giallo)",
+          "answer": "zhovtyi",
+          "hint": "Si pronuncia circa 'zhov-tyi'",
+          "topic": "Colori"
+        }
+      ]
+    },
+    {
+      "id": "ukr-l5",
+      "missionId": "ukr-mission-5",
+      "title": "La famiglia",
+      "icon": "👨‍👩‍👧",
+      "objective": "Imparo la famiglia in ucraino",
+      "xp": 50,
+      "reward": { "stars": 16, "badge": "Esperta della famiglia" },
+      "exercises": [
+        {
+          "id": "ukr-l5-e1",
+          "type": "quiz",
+          "question": "Cosa significa 'мама'?",
+          "options": ["papà", "mamma", "nonna", "sorella"],
+          "correct": 1,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "ukr-l5-e2",
+          "type": "quiz",
+          "question": "Cosa significa 'тато'?",
+          "options": ["nonno", "fratello", "papà", "zio"],
+          "correct": 2,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "ukr-l5-e3",
+          "type": "quiz",
+          "question": "Come si dice 'sorella' in ucraino?",
+          "options": ["брат", "бабуся", "сестра", "дідусь"],
+          "correct": 2,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "ukr-l5-e4",
+          "type": "quiz",
+          "question": "Cosa significa 'бабуся'?",
+          "options": ["mamma", "nonna", "sorella", "zia"],
+          "correct": 1,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "ukr-l5-e5",
+          "type": "quiz",
+          "question": "Come si dice 'fratello' in ucraino?",
+          "options": ["сестра", "дідусь", "тато", "брат"],
+          "correct": 3,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "ukr-l5-e6",
+          "type": "quiz",
+          "question": "Cosa significa 'дідусь'?",
+          "options": ["papà", "fratello", "nonno", "zio"],
+          "correct": 2,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "ukr-l5-e7",
+          "type": "flashcard",
+          "front": "мама / тато / брат",
+          "back": "мама = mamma | тато = papà | брат = fratello",
+          "topic": "Famiglia"
+        },
+        {
+          "id": "ukr-l5-e8",
+          "type": "flashcard",
+          "front": "сестра / бабуся / дідусь",
+          "back": "сестра = sorella | бабуся = nonna | дідусь = nonno",
+          "topic": "Famiglia"
+        },
+        {
+          "id": "ukr-l5-e9",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'мама' (mamma)",
+          "answer": "mama",
+          "hint": "Si pronuncia esattamente come in italiano",
+          "topic": "Famiglia"
+        },
+        {
+          "id": "ukr-l5-e10",
+          "type": "typing",
+          "question": "Scrivi la trascrizione latina di 'сестра' (sorella)",
+          "answer": "sestra",
+          "hint": "Si pronuncia circa 'ses-tra'",
+          "topic": "Famiglia"
+        }
+      ]
+    }
+  ]
+}

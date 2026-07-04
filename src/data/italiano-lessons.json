@@ -1,0 +1,411 @@
+{
+  "subject": "italiano",
+  "title": "Italiano",
+  "icon": "🇮🇹",
+  "color": "#16a34a",
+  "lessons": [
+    {
+      "id": "ita-l1",
+      "missionId": "ita-lesson-mission-1",
+      "title": "Sillabe e parole",
+      "icon": "📝",
+      "objective": "Divido le parole in sillabe e conto correttamente",
+      "xp": 40,
+      "reward": { "stars": 15, "badge": "Esperta delle sillabe" },
+      "exercises": [
+        {
+          "id": "ita-l1-e1",
+          "type": "quiz",
+          "question": "Quante sillabe ha la parola 'ca-sa'?",
+          "options": ["1", "2", "3", "4"],
+          "correct": 1,
+          "topic": "Divisione in sillabe"
+        },
+        {
+          "id": "ita-l1-e2",
+          "type": "quiz",
+          "question": "Quante sillabe ha la parola 'pa-pi-ro'?",
+          "options": ["2", "3", "4", "5"],
+          "correct": 1,
+          "topic": "Divisione in sillabe"
+        },
+        {
+          "id": "ita-l1-e3",
+          "type": "quiz",
+          "question": "Quale parola ha 4 sillabe?",
+          "options": ["gatto", "bambino", "farfalla", "telefono"],
+          "correct": 3,
+          "topic": "Contare le sillabe"
+        },
+        {
+          "id": "ita-l1-e4",
+          "type": "quiz",
+          "question": "Come si divide correttamente in sillabe 'maestra'?",
+          "options": ["mae-stra", "ma-e-stra", "maes-tra", "ma-es-tra"],
+          "correct": 1,
+          "topic": "Divisione in sillabe"
+        },
+        {
+          "id": "ita-l1-e5",
+          "type": "typing",
+          "question": "Scrivi la sillaba mancante: ca-__-lo (cavallo)",
+          "answer": "val",
+          "hint": "ca-val-lo",
+          "topic": "Sillabe mancanti"
+        },
+        {
+          "id": "ita-l1-e6",
+          "type": "typing",
+          "question": "Scrivi la sillaba mancante: bam-__-no (bambino)",
+          "answer": "bi",
+          "hint": "bam-bi-no",
+          "topic": "Sillabe mancanti"
+        },
+        {
+          "id": "ita-l1-e7",
+          "type": "typing",
+          "question": "Quante sillabe ha 'farfalla'? Scrivi solo il numero.",
+          "answer": "3",
+          "hint": "far-fal-la",
+          "topic": "Contare le sillabe"
+        },
+        {
+          "id": "ita-l1-e8",
+          "type": "flashcard",
+          "front": "Come si divide 'albero' in sillabe?",
+          "back": "al-be-ro (3 sillabe)",
+          "topic": "Divisione in sillabe"
+        },
+        {
+          "id": "ita-l1-e9",
+          "type": "flashcard",
+          "front": "Come si divide 'pappagallo' in sillabe?",
+          "back": "pap-pa-gal-lo (4 sillabe)",
+          "topic": "Divisione in sillabe"
+        }
+      ]
+    },
+    {
+      "id": "ita-l2",
+      "missionId": "ita-lesson-mission-2",
+      "title": "Articoli e nomi",
+      "icon": "📖",
+      "objective": "Uso correttamente gli articoli determinativi con i nomi",
+      "xp": 45,
+      "reward": { "stars": 15, "badge": "Maestra degli articoli" },
+      "exercises": [
+        {
+          "id": "ita-l2-e1",
+          "type": "quiz",
+          "question": "Quale articolo va con 'libro' (maschile singolare)?",
+          "options": ["il", "lo", "la", "l'"],
+          "correct": 0,
+          "topic": "Articoli determinativi"
+        },
+        {
+          "id": "ita-l2-e2",
+          "type": "quiz",
+          "question": "Quale articolo va con 'amica' (femminile singolare, inizia per vocale)?",
+          "options": ["la", "l'", "il", "lo"],
+          "correct": 1,
+          "topic": "Articoli determinativi"
+        },
+        {
+          "id": "ita-l2-e3",
+          "type": "quiz",
+          "question": "Quale articolo va con 'zaino' (maschile singolare, inizia per z)?",
+          "options": ["il", "lo", "la", "l'"],
+          "correct": 1,
+          "topic": "Articoli determinativi"
+        },
+        {
+          "id": "ita-l2-e4",
+          "type": "quiz",
+          "question": "Quale articolo va con 'porta' (femminile singolare)?",
+          "options": ["il", "lo", "la", "l'"],
+          "correct": 2,
+          "topic": "Articoli determinativi"
+        },
+        {
+          "id": "ita-l2-e5",
+          "type": "typing",
+          "question": "Scrivi l'articolo per 'sole' (maschile singolare, inizia per consonante)",
+          "answer": "il",
+          "hint": "Articolo maschile singolare davanti a consonante",
+          "topic": "Articoli determinativi"
+        },
+        {
+          "id": "ita-l2-e6",
+          "type": "typing",
+          "question": "Scrivi l'articolo per 'acqua' (femminile singolare, inizia per vocale)",
+          "answer": "l'",
+          "hint": "Davanti a vocale si usa l'apostrofo",
+          "topic": "Articoli determinativi"
+        },
+        {
+          "id": "ita-l2-e7",
+          "type": "typing",
+          "question": "Scrivi l'articolo per 'albero' (maschile singolare, inizia per vocale)",
+          "answer": "l'",
+          "hint": "Davanti a vocale si usa l'apostrofo",
+          "topic": "Articoli determinativi"
+        },
+        {
+          "id": "ita-l2-e8",
+          "type": "flashcard",
+          "front": "Quando si usa l'articolo 'lo'?",
+          "back": "Si usa con nomi maschili singolari che iniziano per s+consonante, z, ps, gn. Es: lo zaino, lo studente, lo gnomo.",
+          "topic": "Articoli determinativi"
+        },
+        {
+          "id": "ita-l2-e9",
+          "type": "flashcard",
+          "front": "Quando si usa l'apostrofo nell'articolo (l')?",
+          "back": "Si usa l' davanti a parole che iniziano per vocale, sia maschili che femminili. Es: l'albero, l'amica, l'uomo.",
+          "topic": "Articoli determinativi"
+        }
+      ]
+    },
+    {
+      "id": "ita-l3",
+      "missionId": "ita-lesson-mission-3",
+      "title": "Verbi al presente",
+      "icon": "✏️",
+      "objective": "Coniugo i verbi al presente indicativo",
+      "xp": 50,
+      "reward": { "stars": 20, "badge": "Piccola scrittrice" },
+      "exercises": [
+        {
+          "id": "ita-l3-e1",
+          "type": "quiz",
+          "question": "Qual è la forma corretta? 'Io ___ a scuola.'",
+          "options": ["vado", "vai", "va", "andiamo"],
+          "correct": 0,
+          "topic": "Verbo andare"
+        },
+        {
+          "id": "ita-l3-e2",
+          "type": "quiz",
+          "question": "Qual è la forma corretta? 'Tu ___ la pizza?'",
+          "options": ["mangio", "mangi", "mangia", "mangiate"],
+          "correct": 1,
+          "topic": "Coniugazione presente"
+        },
+        {
+          "id": "ita-l3-e3",
+          "type": "quiz",
+          "question": "Qual è la forma corretta? 'Lui ___ un libro.'",
+          "options": ["leggo", "leggi", "legge", "leggono"],
+          "correct": 2,
+          "topic": "Coniugazione presente"
+        },
+        {
+          "id": "ita-l3-e4",
+          "type": "quiz",
+          "question": "Come si coniuga 'essere' con 'io'?",
+          "options": ["sono", "sei", "è", "siamo"],
+          "correct": 0,
+          "topic": "Verbo essere"
+        },
+        {
+          "id": "ita-l3-e5",
+          "type": "typing",
+          "question": "Coniuga 'scrivere' alla terza persona singolare (lui/lei)",
+          "answer": "scrive",
+          "hint": "io scrivo, tu scrivi, lui/lei ...",
+          "topic": "Coniugazione presente"
+        },
+        {
+          "id": "ita-l3-e6",
+          "type": "typing",
+          "question": "Coniuga 'avere' alla seconda persona singolare (tu)",
+          "answer": "hai",
+          "hint": "io ho, tu ...",
+          "topic": "Verbo avere"
+        },
+        {
+          "id": "ita-l3-e7",
+          "type": "typing",
+          "question": "Coniuga 'fare' alla prima persona singolare (io)",
+          "answer": "faccio",
+          "hint": "Attenzione: è un verbo irregolare!",
+          "topic": "Verbi irregolari"
+        },
+        {
+          "id": "ita-l3-e8",
+          "type": "flashcard",
+          "front": "Coniugazione del verbo 'essere' al presente",
+          "back": "io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono",
+          "topic": "Verbo essere"
+        },
+        {
+          "id": "ita-l3-e9",
+          "type": "flashcard",
+          "front": "Coniugazione del verbo 'avere' al presente",
+          "back": "io ho, tu hai, lui/lei ha, noi abbiamo, voi avete, loro hanno",
+          "topic": "Verbo avere"
+        }
+      ]
+    },
+    {
+      "id": "ita-l4",
+      "missionId": "ita-lesson-mission-4",
+      "title": "Aggettivi qualificativi",
+      "icon": "🌈",
+      "objective": "Riconosco e uso gli aggettivi qualificativi",
+      "xp": 50,
+      "reward": { "stars": 20, "badge": "Maestra delle parole" },
+      "exercises": [
+        {
+          "id": "ita-l4-e1",
+          "type": "quiz",
+          "question": "Qual è il contrario di 'grande'?",
+          "options": ["piccolo", "lungo", "pesante", "lento"],
+          "correct": 0,
+          "topic": "Contrari"
+        },
+        {
+          "id": "ita-l4-e2",
+          "type": "quiz",
+          "question": "Qual è il contrario di 'felice'?",
+          "options": ["allegro", "triste", "arrabbiato", "calmo"],
+          "correct": 1,
+          "topic": "Contrari"
+        },
+        {
+          "id": "ita-l4-e3",
+          "type": "quiz",
+          "question": "Quale aggettivo descrive qualcuno che aiuta sempre gli altri?",
+          "options": ["cattivo", "pigro", "generoso", "noioso"],
+          "correct": 2,
+          "topic": "Significato degli aggettivi"
+        },
+        {
+          "id": "ita-l4-e4",
+          "type": "quiz",
+          "question": "Come diventa l'aggettivo 'bello' al femminile singolare?",
+          "options": ["belli", "belle", "bella", "bello"],
+          "correct": 2,
+          "topic": "Accordo degli aggettivi"
+        },
+        {
+          "id": "ita-l4-e5",
+          "type": "typing",
+          "question": "Scrivi il contrario di 'lento'",
+          "answer": "veloce",
+          "topic": "Contrari"
+        },
+        {
+          "id": "ita-l4-e6",
+          "type": "typing",
+          "question": "Come si dice 'bello' al femminile singolare?",
+          "answer": "bella",
+          "hint": "Gli aggettivi in -o cambiano in -a al femminile",
+          "topic": "Accordo degli aggettivi"
+        },
+        {
+          "id": "ita-l4-e7",
+          "type": "typing",
+          "question": "Scrivi il contrario di 'duro'",
+          "answer": "morbido",
+          "topic": "Contrari"
+        },
+        {
+          "id": "ita-l4-e8",
+          "type": "flashcard",
+          "front": "Cosa sono gli aggettivi qualificativi?",
+          "back": "Sono parole che indicano la qualità di persone, animali o cose. Es: bello, grande, veloce, dolce, caldo.",
+          "topic": "Definizione di aggettivo"
+        },
+        {
+          "id": "ita-l4-e9",
+          "type": "flashcard",
+          "front": "Come si forma il femminile degli aggettivi in -o?",
+          "back": "Si cambia la -o in -a. Es: bello → bella, piccolo → piccola. Gli aggettivi in -e non cambiano: Es: grande → grande.",
+          "topic": "Accordo degli aggettivi"
+        }
+      ]
+    },
+    {
+      "id": "ita-l5",
+      "missionId": "ita-lesson-mission-5",
+      "title": "Punteggiatura",
+      "icon": "📌",
+      "objective": "Uso correttamente i principali segni di punteggiatura",
+      "xp": 55,
+      "reward": { "stars": 20, "badge": "Virgola d'oro" },
+      "exercises": [
+        {
+          "id": "ita-l5-e1",
+          "type": "quiz",
+          "question": "Quale segno si mette alla fine di una domanda?",
+          "options": [".", ",", "?", "!"],
+          "correct": 2,
+          "topic": "Punto interrogativo"
+        },
+        {
+          "id": "ita-l5-e2",
+          "type": "quiz",
+          "question": "Quale segno esprime una forte emozione o un ordine?",
+          "options": [".", ",", "?", "!"],
+          "correct": 3,
+          "topic": "Punto esclamativo"
+        },
+        {
+          "id": "ita-l5-e3",
+          "type": "quiz",
+          "question": "Che cosa fa la virgola in una frase?",
+          "options": ["Termina la frase", "Fa una pausa breve o separa elementi", "Indica una domanda", "Indica stupore"],
+          "correct": 1,
+          "topic": "Virgola"
+        },
+        {
+          "id": "ita-l5-e4",
+          "type": "quiz",
+          "question": "Quale punteggiatura separa gli elementi nell'elenco: 'Compro pane__ burro__ marmellata.'?",
+          "options": [",", ".", "!", "?"],
+          "correct": 0,
+          "topic": "Virgola"
+        },
+        {
+          "id": "ita-l5-e5",
+          "type": "typing",
+          "question": "Che segno va alla fine di questa frase: 'Come ti chiami'",
+          "answer": "?",
+          "hint": "È una domanda",
+          "topic": "Punto interrogativo"
+        },
+        {
+          "id": "ita-l5-e6",
+          "type": "typing",
+          "question": "Che segno va alla fine di questa frase: 'Che bello'",
+          "answer": "!",
+          "hint": "Esprime un'emozione forte",
+          "topic": "Punto esclamativo"
+        },
+        {
+          "id": "ita-l5-e7",
+          "type": "typing",
+          "question": "Che segno va alla fine di questa frase: 'Oggi fa caldo'",
+          "answer": ".",
+          "hint": "È una frase affermativa normale",
+          "topic": "Punto fermo"
+        },
+        {
+          "id": "ita-l5-e8",
+          "type": "flashcard",
+          "front": "Quando si usa il punto fermo (.)",
+          "back": "Si usa alla fine di una frase affermativa o negativa. Es: 'Il gatto dorme sul divano.'",
+          "topic": "Punto fermo"
+        },
+        {
+          "id": "ita-l5-e9",
+          "type": "flashcard",
+          "front": "Quando si usa il punto esclamativo (!)",
+          "back": "Si usa per esprimere emozioni forti, ordini o esclamazioni. Es: 'Che bella sorpresa!' 'Attento!'",
+          "topic": "Punto esclamativo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "subject": "english",
+  "title": "English",
+  "icon": "🇬🇧",
+  "color": "#dc2626",
+  "lessons": [
+    {
+      "id": "eng-l1",
+      "missionId": "eng-mission-1",
+      "title": "Hello! Greetings",
+      "icon": "👋",
+      "objective": "Imparo a salutare in inglese",
+      "xp": 40,
+      "reward": { "stars": 10, "badge": "Prima parola" },
+      "exercises": [
+        {
+          "id": "eng-l1-e1",
+          "type": "quiz",
+          "question": "Come si dice 'Ciao' in inglese?",
+          "options": ["Hello", "Goodbye", "Please", "Thank you"],
+          "correct": 0,
+          "topic": "Saluti"
+        },
+        {
+          "id": "eng-l1-e2",
+          "type": "quiz",
+          "question": "Come si dice 'Arrivederci' in inglese?",
+          "options": ["Hello", "Goodbye", "Please", "Thank you"],
+          "correct": 1,
+          "topic": "Saluti"
+        },
+        {
+          "id": "eng-l1-e3",
+          "type": "quiz",
+          "question": "Come si dice 'Per favore' in inglese?",
+          "options": ["Hello", "Goodbye", "Please", "Thank you"],
+          "correct": 2,
+          "topic": "Cortesia"
+        },
+        {
+          "id": "eng-l1-e4",
+          "type": "quiz",
+          "question": "Come si dice 'Grazie' in inglese?",
+          "options": ["Hello", "Goodbye", "Please", "Thank you"],
+          "correct": 3,
+          "topic": "Cortesia"
+        },
+        {
+          "id": "eng-l1-e5",
+          "type": "typing",
+          "question": "Come si dice 'Ciao' in inglese?",
+          "answer": "hello",
+          "hint": "Inizia con H...",
+          "topic": "Saluti"
+        },
+        {
+          "id": "eng-l1-e6",
+          "type": "typing",
+          "question": "Come si dice 'Grazie' in inglese?",
+          "answer": "thank you",
+          "hint": "Due parole: thank ...",
+          "topic": "Cortesia"
+        },
+        {
+          "id": "eng-l1-e7",
+          "type": "quiz",
+          "question": "Come si dice 'Buongiorno' in inglese?",
+          "options": ["Good morning", "Good night", "See you later", "No problem"],
+          "correct": 0,
+          "topic": "Saluti"
+        },
+        {
+          "id": "eng-l1-e8",
+          "type": "flashcard",
+          "front": "Come si dice 'Ciao / Salve' in inglese?",
+          "back": "Hello (oppure Hi, più informale)",
+          "topic": "Saluti"
+        },
+        {
+          "id": "eng-l1-e9",
+          "type": "flashcard",
+          "front": "Come si dice 'Arrivederci' in inglese?",
+          "back": "Goodbye (oppure Bye, più informale)",
+          "topic": "Saluti"
+        },
+        {
+          "id": "eng-l1-e10",
+          "type": "flashcard",
+          "front": "Come si dice 'Per favore' e 'Grazie' in inglese?",
+          "back": "Please = Per favore | Thank you = Grazie",
+          "topic": "Cortesia"
+        }
+      ]
+    },
+    {
+      "id": "eng-l2",
+      "missionId": "eng-mission-2",
+      "title": "Numbers 1-20",
+      "icon": "🔢",
+      "objective": "Conto in inglese fino a 20",
+      "xp": 45,
+      "reward": { "stars": 15, "badge": "Contadino in erba" },
+      "exercises": [
+        {
+          "id": "eng-l2-e1",
+          "type": "quiz",
+          "question": "Come si dice '1' in inglese?",
+          "options": ["one", "two", "three", "four"],
+          "correct": 0,
+          "topic": "Numeri 1-5"
+        },
+        {
+          "id": "eng-l2-e2",
+          "type": "quiz",
+          "question": "Come si dice '5' in inglese?",
+          "options": ["four", "six", "five", "seven"],
+          "correct": 2,
+          "topic": "Numeri 1-5"
+        },
+        {
+          "id": "eng-l2-e3",
+          "type": "quiz",
+          "question": "Come si dice '10' in inglese?",
+          "options": ["nine", "ten", "eleven", "eight"],
+          "correct": 1,
+          "topic": "Numeri 6-10"
+        },
+        {
+          "id": "eng-l2-e4",
+          "type": "quiz",
+          "question": "Come si dice '15' in inglese?",
+          "options": ["thirteen", "fourteen", "fifteen", "sixteen"],
+          "correct": 2,
+          "topic": "Numeri 11-20"
+        },
+        {
+          "id": "eng-l2-e5",
+          "type": "quiz",
+          "question": "Come si dice '20' in inglese?",
+          "options": ["twelve", "twenty", "sixteen", "eighteen"],
+          "correct": 1,
+          "topic": "Numeri 11-20"
+        },
+        {
+          "id": "eng-l2-e6",
+          "type": "typing",
+          "question": "Come si scrive il numero 3 in inglese?",
+          "answer": "three",
+          "hint": "Inizia con th...",
+          "topic": "Numeri 1-5"
+        },
+        {
+          "id": "eng-l2-e7",
+          "type": "typing",
+          "question": "Come si scrive il numero 7 in inglese?",
+          "answer": "seven",
+          "hint": "Inizia con s...",
+          "topic": "Numeri 6-10"
+        },
+        {
+          "id": "eng-l2-e8",
+          "type": "typing",
+          "question": "Come si scrive il numero 12 in inglese?",
+          "answer": "twelve",
+          "hint": "Inizia con tw...",
+          "topic": "Numeri 11-20"
+        },
+        {
+          "id": "eng-l2-e9",
+          "type": "flashcard",
+          "front": "Come si dicono i numeri 1-5 in inglese?",
+          "back": "1 = one | 2 = two | 3 = three | 4 = four | 5 = five",
+          "topic": "Numeri 1-5"
+        },
+        {
+          "id": "eng-l2-e10",
+          "type": "flashcard",
+          "front": "Come si dicono i numeri 6-10 in inglese?",
+          "back": "6 = six | 7 = seven | 8 = eight | 9 = nine | 10 = ten",
+          "topic": "Numeri 6-10"
+        }
+      ]
+    },
+    {
+      "id": "eng-l3",
+      "missionId": "eng-mission-3",
+      "title": "Colors and Shapes",
+      "icon": "🎨",
+      "objective": "Imparo i colori e le forme in inglese",
+      "xp": 45,
+      "reward": { "stars": 15, "badge": "Artista bilingue" },
+      "exercises": [
+        {
+          "id": "eng-l3-e1",
+          "type": "quiz",
+          "question": "Come si dice 'rosso' in inglese?",
+          "options": ["blue", "green", "red", "yellow"],
+          "correct": 2,
+          "topic": "Colori"
+        },
+        {
+          "id": "eng-l3-e2",
+          "type": "quiz",
+          "question": "Come si dice 'blu' in inglese?",
+          "options": ["blue", "red", "green", "yellow"],
+          "correct": 0,
+          "topic": "Colori"
+        },
+        {
+          "id": "eng-l3-e3",
+          "type": "quiz",
+          "question": "Come si dice 'cerchio' in inglese?",
+          "options": ["square", "triangle", "circle", "star"],
+          "correct": 2,
+          "topic": "Forme"
+        },
+        {
+          "id": "eng-l3-e4",
+          "type": "quiz",
+          "question": "Come si dice 'verde' in inglese?",
+          "options": ["purple", "green", "orange", "pink"],
+          "correct": 1,
+          "topic": "Colori"
+        },
+        {
+          "id": "eng-l3-e5",
+          "type": "quiz",
+          "question": "Come si dice 'triangolo' in inglese?",
+          "options": ["square", "rectangle", "triangle", "circle"],
+          "correct": 2,
+          "topic": "Forme"
+        },
+        {
+          "id": "eng-l3-e6",
+          "type": "typing",
+          "question": "Come si dice 'giallo' in inglese?",
+          "answer": "yellow",
+          "hint": "Inizia con y...",
+          "topic": "Colori"
+        },
+        {
+          "id": "eng-l3-e7",
+          "type": "typing",
+          "question": "Come si dice 'quadrato' in inglese?",
+          "answer": "square",
+          "hint": "Inizia con sq...",
+          "topic": "Forme"
+        },
+        {
+          "id": "eng-l3-e8",
+          "type": "typing",
+          "question": "Come si dice 'blu' in inglese?",
+          "answer": "blue",
+          "hint": "Inizia con bl...",
+          "topic": "Colori"
+        },
+        {
+          "id": "eng-l3-e9",
+          "type": "flashcard",
+          "front": "Come si dicono i colori principali in inglese?",
+          "back": "rosso = red | blu = blue | verde = green | giallo = yellow | bianco = white | nero = black",
+          "topic": "Colori"
+        },
+        {
+          "id": "eng-l3-e10",
+          "type": "flashcard",
+          "front": "Come si dicono le forme principali in inglese?",
+          "back": "cerchio = circle | quadrato = square | triangolo = triangle | rettangolo = rectangle",
+          "topic": "Forme"
+        }
+      ]
+    },
+    {
+      "id": "eng-l4",
+      "missionId": "eng-mission-4",
+      "title": "My Family",
+      "icon": "👨‍👩‍👧",
+      "objective": "Imparo i membri della famiglia in inglese",
+      "xp": 50,
+      "reward": { "stars": 20, "badge": "Famiglia globale" },
+      "exercises": [
+        {
+          "id": "eng-l4-e1",
+          "type": "quiz",
+          "question": "Come si dice 'mamma' in inglese?",
+          "options": ["father", "mother", "brother", "sister"],
+          "correct": 1,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "eng-l4-e2",
+          "type": "quiz",
+          "question": "Come si dice 'papà' in inglese?",
+          "options": ["father", "mother", "brother", "sister"],
+          "correct": 0,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "eng-l4-e3",
+          "type": "quiz",
+          "question": "Come si dice 'fratello' in inglese?",
+          "options": ["father", "mother", "brother", "sister"],
+          "correct": 2,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "eng-l4-e4",
+          "type": "quiz",
+          "question": "Come si dice 'sorella' in inglese?",
+          "options": ["father", "mother", "brother", "sister"],
+          "correct": 3,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "eng-l4-e5",
+          "type": "quiz",
+          "question": "Come si dice 'nonna' in inglese?",
+          "options": ["grandmother", "grandfather", "aunt", "cousin"],
+          "correct": 0,
+          "topic": "Famiglia"
+        },
+        {
+          "id": "eng-l4-e6",
+          "type": "typing",
+          "question": "Come si dice 'sorella' in inglese?",
+          "answer": "sister",
+          "hint": "Inizia con s...",
+          "topic": "Famiglia"
+        },
+        {
+          "id": "eng-l4-e7",
+          "type": "typing",
+          "question": "Come si dice 'fratello' in inglese?",
+          "answer": "brother",
+          "hint": "Inizia con br...",
+          "topic": "Famiglia"
+        },
+        {
+          "id": "eng-l4-e8",
+          "type": "typing",
+          "question": "Come si dice 'nonno' in inglese?",
+          "answer": "grandfather",
+          "hint": "Grand + father...",
+          "topic": "Famiglia"
+        },
+        {
+          "id": "eng-l4-e9",
+          "type": "flashcard",
+          "front": "Come si dicono mamma e papà in inglese?",
+          "back": "mamma = mother (o mom/mum) | papà = father (o dad)",
+          "topic": "Famiglia"
+        },
+        {
+          "id": "eng-l4-e10",
+          "type": "flashcard",
+          "front": "Come si dicono nonna e nonno in inglese?",
+          "back": "nonna = grandmother (o grandma) | nonno = grandfather (o grandpa)",
+          "topic": "Famiglia"
+        }
+      ]
+    },
+    {
+      "id": "eng-l5",
+      "missionId": "eng-mission-5",
+      "title": "Animals",
+      "icon": "🐾",
+      "objective": "Imparo gli animali in inglese",
+      "xp": 50,
+      "reward": { "stars": 20, "badge": "Amico degli animali" },
+      "exercises": [
+        {
+          "id": "eng-l5-e1",
+          "type": "quiz",
+          "question": "Come si dice 'cane' in inglese?",
+          "options": ["cat", "dog", "bird", "fish"],
+          "correct": 1,
+          "topic": "Animali"
+        },
+        {
+          "id": "eng-l5-e2",
+          "type": "quiz",
+          "question": "Come si dice 'gatto' in inglese?",
+          "options": ["cat", "dog", "bird", "fish"],
+          "correct": 0,
+          "topic": "Animali"
+        },
+        {
+          "id": "eng-l5-e3",
+          "type": "quiz",
+          "question": "Come si dice 'cavallo' in inglese?",
+          "options": ["horse", "cow", "pig", "sheep"],
+          "correct": 0,
+          "topic": "Animali"
+        },
+        {
+          "id": "eng-l5-e4",
+          "type": "quiz",
+          "question": "Come si dice 'uccello' in inglese?",
+          "options": ["cat", "dog", "bird", "fish"],
+          "correct": 2,
+          "topic": "Animali"
+        },
+        {
+          "id": "eng-l5-e5",
+          "type": "quiz",
+          "question": "Come si dice 'coniglio' in inglese?",
+          "options": ["rabbit", "hamster", "turtle", "snake"],
+          "correct": 0,
+          "topic": "Animali"
+        },
+        {
+          "id": "eng-l5-e6",
+          "type": "typing",
+          "question": "Come si dice 'pesce' in inglese?",
+          "answer": "fish",
+          "hint": "Inizia con f...",
+          "topic": "Animali"
+        },
+        {
+          "id": "eng-l5-e7",
+          "type": "typing",
+          "question": "Come si dice 'mucca' in inglese?",
+          "answer": "cow",
+          "hint": "Inizia con c...",
+          "topic": "Animali"
+        },
+        {
+          "id": "eng-l5-e8",
+          "type": "typing",
+          "question": "Come si dice 'uccello' in inglese?",
+          "answer": "bird",
+          "hint": "Inizia con b...",
+          "topic": "Animali"
+        },
+        {
+          "id": "eng-l5-e9",
+          "type": "flashcard",
+          "front": "Come si dicono cane e gatto in inglese?",
+          "back": "cane = dog | gatto = cat",
+          "topic": "Animali"
+        },
+        {
+          "id": "eng-l5-e10",
+          "type": "flashcard",
+          "front": "Come si dicono cavallo, mucca e maiale in inglese?",
+          "back": "cavallo = horse | mucca = cow | maiale = pig",
+          "topic": "Animali"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "subject": "geografia",
+  "title": "Geografia",
+  "icon": "🗺️",
+  "color": "#ea580c",
+  "lessons": [
+    {
+      "id": "geo-l1",
+      "missionId": "geo-mission-1",
+      "title": "I punti cardinali",
+      "icon": "🧭",
+      "objective": "Conosco i punti cardinali",
+      "xp": 40,
+      "reward": { "stars": 12, "badge": "Piccola bussola" },
+      "exercises": [
+        {
+          "id": "geo-l1-e1",
+          "type": "quiz",
+          "question": "Da quale direzione sorge il sole ogni mattina?",
+          "options": ["Est", "Ovest", "Nord", "Sud"],
+          "correct": 0,
+          "topic": "Punti cardinali"
+        },
+        {
+          "id": "geo-l1-e2",
+          "type": "quiz",
+          "question": "Qual è il punto cardinale opposto a Nord?",
+          "options": ["Est", "Ovest", "Sud", "Nord-Est"],
+          "correct": 2,
+          "topic": "Punti cardinali opposti"
+        },
+        {
+          "id": "geo-l1-e3",
+          "type": "quiz",
+          "question": "Verso quale direzione tramonta il sole ogni sera?",
+          "options": ["Nord", "Sud", "Est", "Ovest"],
+          "correct": 3,
+          "topic": "Punti cardinali"
+        },
+        {
+          "id": "geo-l1-e4",
+          "type": "quiz",
+          "question": "Quale abbreviazione indica il punto cardinale 'Ovest'?",
+          "options": ["N", "S", "E", "O"],
+          "correct": 3,
+          "topic": "Abbreviazioni punti cardinali"
+        },
+        {
+          "id": "geo-l1-e5",
+          "type": "typing",
+          "question": "Scrivi l'abbreviazione del punto cardinale 'Nord'",
+          "answer": "n",
+          "hint": "È la prima lettera della parola",
+          "topic": "Abbreviazioni punti cardinali"
+        },
+        {
+          "id": "geo-l1-e6",
+          "type": "typing",
+          "question": "Scrivi il nome completo del punto cardinale 'E'",
+          "answer": "est",
+          "topic": "Punti cardinali"
+        },
+        {
+          "id": "geo-l1-e7",
+          "type": "typing",
+          "question": "Qual è il punto cardinale opposto a Est?",
+          "answer": "ovest",
+          "topic": "Punti cardinali opposti"
+        },
+        {
+          "id": "geo-l1-e8",
+          "type": "flashcard",
+          "front": "N",
+          "back": "Nord — indica la direzione verso il Polo Nord. Il sole non tramonta mai esattamente a Nord.",
+          "topic": "Abbreviazioni punti cardinali"
+        },
+        {
+          "id": "geo-l1-e9",
+          "type": "flashcard",
+          "front": "S",
+          "back": "Sud — il punto cardinale opposto al Nord. Indica la direzione verso il Polo Sud.",
+          "topic": "Abbreviazioni punti cardinali"
+        },
+        {
+          "id": "geo-l1-e10",
+          "type": "flashcard",
+          "front": "E ed O",
+          "back": "E = Est (sorge il sole) — O = Ovest (tramonta il sole). Est e Ovest sono opposti tra loro.",
+          "topic": "Abbreviazioni punti cardinali"
+        }
+      ]
+    },
+    {
+      "id": "geo-l2",
+      "missionId": "geo-mission-2",
+      "title": "I continenti",
+      "icon": "🌍",
+      "objective": "Conosco i 7 continenti",
+      "xp": 45,
+      "reward": { "stars": 15, "badge": "Esploratrice del mondo" },
+      "exercises": [
+        {
+          "id": "geo-l2-e1",
+          "type": "quiz",
+          "question": "In quale continente si trova l'Italia?",
+          "options": ["Africa", "Europa", "Asia", "America"],
+          "correct": 1,
+          "topic": "Continenti"
+        },
+        {
+          "id": "geo-l2-e2",
+          "type": "quiz",
+          "question": "Qual è il continente più grande del mondo?",
+          "options": ["America", "Europa", "Africa", "Asia"],
+          "correct": 3,
+          "topic": "Continenti"
+        },
+        {
+          "id": "geo-l2-e3",
+          "type": "quiz",
+          "question": "Quanti continenti ci sono sul pianeta Terra?",
+          "options": ["5", "6", "7", "8"],
+          "correct": 2,
+          "topic": "Continenti"
+        },
+        {
+          "id": "geo-l2-e4",
+          "type": "quiz",
+          "question": "Quale continente si trova vicino al Polo Sud?",
+          "options": ["Australia", "Antartide", "Africa", "America del Sud"],
+          "correct": 1,
+          "topic": "Continenti"
+        },
+        {
+          "id": "geo-l2-e5",
+          "type": "typing",
+          "question": "Scrivi il nome del continente dove si trova l'Italia",
+          "answer": "europa",
+          "topic": "Continenti"
+        },
+        {
+          "id": "geo-l2-e6",
+          "type": "typing",
+          "question": "Scrivi il nome del continente più grande del mondo",
+          "answer": "asia",
+          "topic": "Continenti"
+        },
+        {
+          "id": "geo-l2-e7",
+          "type": "typing",
+          "question": "In quale continente si trovano il Brasile e l'Argentina?",
+          "answer": "america",
+          "hint": "È divisa in Nord e Sud",
+          "topic": "Continenti"
+        },
+        {
+          "id": "geo-l2-e8",
+          "type": "flashcard",
+          "front": "Europa",
+          "back": "Il continente dove si trova l'Italia. Ha circa 50 paesi. Il Mar Mediterraneo è a sud.",
+          "topic": "Continenti"
+        },
+        {
+          "id": "geo-l2-e9",
+          "type": "flashcard",
+          "front": "Asia",
+          "back": "Il continente più grande e più popolato del mondo. Include Cina, India, Giappone e Russia.",
+          "topic": "Continenti"
+        },
+        {
+          "id": "geo-l2-e10",
+          "type": "flashcard",
+          "front": "Africa",
+          "back": "Il secondo continente più grande. È attraversato dall'equatore e ha il deserto del Sahara.",
+          "topic": "Continenti"
+        }
+      ]
+    },
+    {
+      "id": "geo-l3",
+      "missionId": "geo-mission-3",
+      "title": "Gli oceani e i mari",
+      "icon": "🌊",
+      "objective": "Conosco i principali oceani e mari",
+      "xp": 45,
+      "reward": { "stars": 15, "badge": "Capitana dei mari" },
+      "exercises": [
+        {
+          "id": "geo-l3-e1",
+          "type": "quiz",
+          "question": "Qual è l'oceano più grande del mondo?",
+          "options": ["Atlantico", "Indiano", "Pacifico", "Artico"],
+          "correct": 2,
+          "topic": "Oceani"
+        },
+        {
+          "id": "geo-l3-e2",
+          "type": "quiz",
+          "question": "Quale mare bagna le coste dell'Italia?",
+          "options": ["Oceano Atlantico", "Mar Mediterraneo", "Oceano Pacifico", "Mar del Nord"],
+          "correct": 1,
+          "topic": "Mari d'Italia"
+        },
+        {
+          "id": "geo-l3-e3",
+          "type": "quiz",
+          "question": "Quanti oceani ci sono sulla Terra?",
+          "options": ["3", "4", "5", "6"],
+          "correct": 2,
+          "topic": "Oceani"
+        },
+        {
+          "id": "geo-l3-e4",
+          "type": "quiz",
+          "question": "Quale oceano separa l'Europa dall'America?",
+          "options": ["Pacifico", "Indiano", "Artico", "Atlantico"],
+          "correct": 3,
+          "topic": "Oceani"
+        },
+        {
+          "id": "geo-l3-e5",
+          "type": "typing",
+          "question": "Scrivi il nome del mare che bagna l'Italia (due parole)",
+          "answer": "mar mediterraneo",
+          "hint": "Circonda l'Italia a ovest, est e sud",
+          "topic": "Mari d'Italia"
+        },
+        {
+          "id": "geo-l3-e6",
+          "type": "typing",
+          "question": "Scrivi il nome dell'oceano più grande del mondo",
+          "answer": "pacifico",
+          "topic": "Oceani"
+        },
+        {
+          "id": "geo-l3-e7",
+          "type": "typing",
+          "question": "Come si chiama l'oceano tra l'Europa, l'Africa e le Americhe?",
+          "answer": "atlantico",
+          "topic": "Oceani"
+        },
+        {
+          "id": "geo-l3-e8",
+          "type": "flashcard",
+          "front": "Oceano Pacifico",
+          "back": "Il più grande oceano del mondo. Si trova tra Asia, Australia e le Americhe. Copre circa un terzo della Terra.",
+          "topic": "Oceani"
+        },
+        {
+          "id": "geo-l3-e9",
+          "type": "flashcard",
+          "front": "Oceano Atlantico",
+          "back": "L'oceano tra l'Europa, l'Africa e le Americhe. Il Titanic affondò qui nel 1912.",
+          "topic": "Oceani"
+        },
+        {
+          "id": "geo-l3-e10",
+          "type": "flashcard",
+          "front": "Mar Mediterraneo",
+          "back": "Il mare che bagna l'Italia. Non è un oceano! È circondato da Europa, Africa e Asia.",
+          "topic": "Mari d'Italia"
+        }
+      ]
+    },
+    {
+      "id": "geo-l4",
+      "missionId": "geo-mission-4",
+      "title": "L'Italia e le sue regioni",
+      "icon": "🇮🇹",
+      "objective": "Conosco le regioni d'Italia",
+      "xp": 50,
+      "reward": { "stars": 18, "badge": "Conoscitrice d'Italia" },
+      "exercises": [
+        {
+          "id": "geo-l4-e1",
+          "type": "quiz",
+          "question": "Qual è la capitale d'Italia?",
+          "options": ["Milano", "Napoli", "Roma", "Torino"],
+          "correct": 2,
+          "topic": "Capitale d'Italia"
+        },
+        {
+          "id": "geo-l4-e2",
+          "type": "quiz",
+          "question": "In quale regione si trova Roma?",
+          "options": ["Toscana", "Lombardia", "Campania", "Lazio"],
+          "correct": 3,
+          "topic": "Regioni d'Italia"
+        },
+        {
+          "id": "geo-l4-e3",
+          "type": "quiz",
+          "question": "Quante regioni ha l'Italia?",
+          "options": ["15", "18", "20", "22"],
+          "correct": 2,
+          "topic": "Regioni d'Italia"
+        },
+        {
+          "id": "geo-l4-e4",
+          "type": "quiz",
+          "question": "Qual è il capoluogo della Lombardia?",
+          "options": ["Torino", "Milano", "Napoli", "Bologna"],
+          "correct": 1,
+          "topic": "Capoluoghi di regione"
+        },
+        {
+          "id": "geo-l4-e5",
+          "type": "typing",
+          "question": "Scrivi il capoluogo della Toscana",
+          "answer": "firenze",
+          "hint": "Città famosa per il Duomo e gli Uffizi",
+          "topic": "Capoluoghi di regione"
+        },
+        {
+          "id": "geo-l4-e6",
+          "type": "typing",
+          "question": "Scrivi il nome della regione di cui Napoli è il capoluogo",
+          "answer": "campania",
+          "topic": "Regioni d'Italia"
+        },
+        {
+          "id": "geo-l4-e7",
+          "type": "typing",
+          "question": "Scrivi il capoluogo del Piemonte",
+          "answer": "torino",
+          "hint": "Città famosa per la FIAT e la Juventus",
+          "topic": "Capoluoghi di regione"
+        },
+        {
+          "id": "geo-l4-e8",
+          "type": "flashcard",
+          "front": "Lazio",
+          "back": "Regione del centro Italia. Capoluogo: Roma, che è anche la capitale d'Italia.",
+          "topic": "Regioni d'Italia"
+        },
+        {
+          "id": "geo-l4-e9",
+          "type": "flashcard",
+          "front": "Lombardia",
+          "back": "La regione più popolata d'Italia. Capoluogo: Milano, centro finanziario e della moda.",
+          "topic": "Regioni d'Italia"
+        },
+        {
+          "id": "geo-l4-e10",
+          "type": "flashcard",
+          "front": "Toscana",
+          "back": "Regione del centro Italia, famosa per arte e paesaggi. Capoluogo: Firenze.",
+          "topic": "Regioni d'Italia"
+        }
+      ]
+    },
+    {
+      "id": "geo-l5",
+      "missionId": "geo-mission-5",
+      "title": "Il clima e l'ambiente",
+      "icon": "☀️",
+      "objective": "Conosco i diversi climi della Terra",
+      "xp": 50,
+      "reward": { "stars": 18, "badge": "Climatologa in erba" },
+      "exercises": [
+        {
+          "id": "geo-l5-e1",
+          "type": "quiz",
+          "question": "Quale tipo di clima ha pochissime piogge e temperature molto alte?",
+          "options": ["Tropicale", "Polare", "Desertico", "Temperato"],
+          "correct": 2,
+          "topic": "Tipi di clima"
+        },
+        {
+          "id": "geo-l5-e2",
+          "type": "quiz",
+          "question": "Qual è il clima più freddo della Terra?",
+          "options": ["Desertico", "Tropicale", "Polare", "Mediterraneo"],
+          "correct": 2,
+          "topic": "Tipi di clima"
+        },
+        {
+          "id": "geo-l5-e3",
+          "type": "quiz",
+          "question": "Che tipo di clima ha l'Italia?",
+          "options": ["Tropicale", "Polare", "Desertico", "Mediterraneo"],
+          "correct": 3,
+          "topic": "Clima in Italia"
+        },
+        {
+          "id": "geo-l5-e4",
+          "type": "quiz",
+          "question": "Quale clima ha le piogge più abbondanti tutto l'anno?",
+          "options": ["Desertico", "Polare", "Mediterraneo", "Tropicale"],
+          "correct": 3,
+          "topic": "Tipi di clima"
+        },
+        {
+          "id": "geo-l5-e5",
+          "type": "typing",
+          "question": "Come si chiama il clima caldo e secco tipico del deserto del Sahara?",
+          "answer": "desertico",
+          "topic": "Tipi di clima"
+        },
+        {
+          "id": "geo-l5-e6",
+          "type": "typing",
+          "question": "Come si chiama il clima che si trova ai Poli Nord e Sud?",
+          "answer": "polare",
+          "topic": "Tipi di clima"
+        },
+        {
+          "id": "geo-l5-e7",
+          "type": "typing",
+          "question": "Quale clima è tipico dell'Italia, con estati calde e inverni miti?",
+          "answer": "mediterraneo",
+          "hint": "Prende il nome dal mare che circonda l'Italia",
+          "topic": "Clima in Italia"
+        },
+        {
+          "id": "geo-l5-e8",
+          "type": "flashcard",
+          "front": "Clima Desertico",
+          "back": "Pochissime piogge, temperature altissime di giorno e fredde di notte. Esempio: deserto del Sahara.",
+          "topic": "Tipi di clima"
+        },
+        {
+          "id": "geo-l5-e9",
+          "type": "flashcard",
+          "front": "Clima Polare",
+          "back": "Sempre molto freddo, con ghiacci e neve tutto l'anno. Si trova ai Poli Nord e Sud.",
+          "topic": "Tipi di clima"
+        },
+        {
+          "id": "geo-l5-e10",
+          "type": "flashcard",
+          "front": "Clima Mediterraneo",
+          "back": "Estati calde e secche, inverni miti con piogge. Tipico dell'Italia e di tutto il Sud Europa.",
+          "topic": "Clima in Italia"
+        }
+      ]
+    }
+  ]
+}

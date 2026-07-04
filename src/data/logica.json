@@ -1,0 +1,463 @@
+{
+  "subject": "logica",
+  "title": "Logica",
+  "icon": "🧠",
+  "color": "#0891b2",
+  "lessons": [
+    {
+      "id": "log-l1",
+      "missionId": "log-mission-1",
+      "title": "Sequenze e pattern",
+      "icon": "🔢",
+      "objective": "Riconosco e completo le sequenze",
+      "xp": 45,
+      "reward": { "stars": 15, "badge": "Cacciatrice di pattern" },
+      "exercises": [
+        {
+          "id": "log-l1-e1",
+          "type": "quiz",
+          "question": "Quale numero viene dopo nella sequenza: 2, 4, 6, 8, __?",
+          "options": ["9", "10", "12", "11"],
+          "correct": 1,
+          "topic": "Sequenze +2"
+        },
+        {
+          "id": "log-l1-e2",
+          "type": "quiz",
+          "question": "Quale numero viene dopo nella sequenza: 1, 3, 9, 27, __?",
+          "options": ["54", "81", "72", "36"],
+          "correct": 1,
+          "topic": "Sequenze ×3"
+        },
+        {
+          "id": "log-l1-e3",
+          "type": "quiz",
+          "question": "Quale numero viene dopo nella sequenza: 1, 2, 4, 8, __?",
+          "options": ["12", "16", "10", "14"],
+          "correct": 1,
+          "topic": "Sequenze ×2"
+        },
+        {
+          "id": "log-l1-e4",
+          "type": "quiz",
+          "question": "Quale numero viene dopo nella sequenza: 50, 45, 40, 35, __?",
+          "options": ["25", "30", "32", "28"],
+          "correct": 1,
+          "topic": "Sequenze -5"
+        },
+        {
+          "id": "log-l1-e5",
+          "type": "typing",
+          "question": "Qual è il prossimo numero: 5, 10, 15, 20, __?",
+          "answer": "25",
+          "hint": "Ogni numero è 5 in più del precedente",
+          "topic": "Sequenze +5"
+        },
+        {
+          "id": "log-l1-e6",
+          "type": "typing",
+          "question": "Qual è il prossimo numero: 3, 6, 9, 12, __?",
+          "answer": "15",
+          "hint": "Ogni numero è 3 in più del precedente",
+          "topic": "Sequenze +3"
+        },
+        {
+          "id": "log-l1-e7",
+          "type": "typing",
+          "question": "Qual è il prossimo numero: 100, 90, 80, 70, __?",
+          "answer": "60",
+          "hint": "Ogni numero è 10 in meno del precedente",
+          "topic": "Sequenze -10"
+        },
+        {
+          "id": "log-l1-e8",
+          "type": "flashcard",
+          "front": "Sequenza +3",
+          "back": "Ogni numero è 3 in più del precedente. Esempio: 1, 4, 7, 10, 13, 16...",
+          "topic": "Sequenze +3"
+        },
+        {
+          "id": "log-l1-e9",
+          "type": "flashcard",
+          "front": "Sequenza ×2",
+          "back": "Ogni numero è il doppio del precedente. Esempio: 1, 2, 4, 8, 16, 32...",
+          "topic": "Sequenze ×2"
+        },
+        {
+          "id": "log-l1-e10",
+          "type": "flashcard",
+          "front": "Sequenza -5",
+          "back": "Ogni numero è 5 in meno del precedente. Esempio: 50, 45, 40, 35, 30, 25...",
+          "topic": "Sequenze -5"
+        }
+      ]
+    },
+    {
+      "id": "log-l2",
+      "missionId": "log-mission-2",
+      "title": "Classificazione",
+      "icon": "🗂️",
+      "objective": "Classifico oggetti per caratteristiche",
+      "xp": 45,
+      "reward": { "stars": 15, "badge": "Esperta classificatrice" },
+      "exercises": [
+        {
+          "id": "log-l2-e1",
+          "type": "quiz",
+          "question": "Quale di questi NON appartiene al gruppo degli animali?",
+          "options": ["cane", "gatto", "rosa", "coniglio"],
+          "correct": 2,
+          "topic": "Classificazione animali/piante"
+        },
+        {
+          "id": "log-l2-e2",
+          "type": "quiz",
+          "question": "Quante zampe ha un ragno?",
+          "options": ["6", "8", "4", "10"],
+          "correct": 1,
+          "topic": "Classificazione animali"
+        },
+        {
+          "id": "log-l2-e3",
+          "type": "quiz",
+          "question": "Quale di questi NON è un frutto?",
+          "options": ["mela", "pera", "carota", "uva"],
+          "correct": 2,
+          "topic": "Classificazione frutta/verdura"
+        },
+        {
+          "id": "log-l2-e4",
+          "type": "quiz",
+          "question": "Quale di questi è un mammifero?",
+          "options": ["serpente", "aquila", "balena", "coccodrillo"],
+          "correct": 2,
+          "topic": "Classificazione animali"
+        },
+        {
+          "id": "log-l2-e5",
+          "type": "typing",
+          "question": "Cane, gatto e cavallo appartengono alla categoria degli __",
+          "answer": "animali",
+          "topic": "Classificazione animali"
+        },
+        {
+          "id": "log-l2-e6",
+          "type": "typing",
+          "question": "Quale non appartiene al gruppo? treno, barca, automobile, bicicletta, sedia — scrivi la risposta",
+          "answer": "sedia",
+          "hint": "Tutti gli altri sono mezzi di trasporto",
+          "topic": "Classificazione oggetti"
+        },
+        {
+          "id": "log-l2-e7",
+          "type": "typing",
+          "question": "Rosa, tulipano, girasole e quercia: quale NON è un fiore?",
+          "answer": "quercia",
+          "hint": "È un albero, non un fiore",
+          "topic": "Classificazione piante"
+        },
+        {
+          "id": "log-l2-e8",
+          "type": "flashcard",
+          "front": "Mammiferi",
+          "back": "Animali a sangue caldo che allattano i piccoli. Esempi: cane, gatto, balena, elefante, essere umano.",
+          "topic": "Classificazione animali"
+        },
+        {
+          "id": "log-l2-e9",
+          "type": "flashcard",
+          "front": "Insetti",
+          "back": "Animali con 6 zampe e corpo in 3 parti. Esempi: formica, farfalla, ape. Attenzione: il ragno ha 8 zampe e NON è un insetto!",
+          "topic": "Classificazione animali"
+        },
+        {
+          "id": "log-l2-e10",
+          "type": "flashcard",
+          "front": "Come si classifica un oggetto?",
+          "back": "Si trovano le caratteristiche comuni. Esempio: mela, pera e uva sono tutti frutti (crescono sulle piante, sono dolci, hanno semi).",
+          "topic": "Classificazione oggetti"
+        }
+      ]
+    },
+    {
+      "id": "log-l3",
+      "missionId": "log-mission-3",
+      "title": "Vero o Falso",
+      "icon": "✅",
+      "objective": "Valuto affermazioni vere e false",
+      "xp": 50,
+      "reward": { "stars": 18, "badge": "Detective della verità" },
+      "exercises": [
+        {
+          "id": "log-l3-e1",
+          "type": "quiz",
+          "question": "\"Tutti i cani sono animali\" — questa affermazione è:",
+          "options": ["Vero", "Falso", "Dipende", "Non si sa"],
+          "correct": 0,
+          "topic": "Vero o Falso"
+        },
+        {
+          "id": "log-l3-e2",
+          "type": "quiz",
+          "question": "\"Tutti gli animali sono cani\" — questa affermazione è:",
+          "options": ["Vero", "Falso", "Dipende", "Non si sa"],
+          "correct": 1,
+          "topic": "Vero o Falso"
+        },
+        {
+          "id": "log-l3-e3",
+          "type": "quiz",
+          "question": "\"Il sole è una stella\" — questa affermazione è:",
+          "options": ["Falso", "Vero", "Dipende", "Non si sa"],
+          "correct": 1,
+          "topic": "Vero o Falso"
+        },
+        {
+          "id": "log-l3-e4",
+          "type": "quiz",
+          "question": "\"Tutti i quadrati sono rettangoli\" — questa affermazione è:",
+          "options": ["Vero", "Falso", "Dipende", "Non si sa"],
+          "correct": 0,
+          "topic": "Vero o Falso"
+        },
+        {
+          "id": "log-l3-e5",
+          "type": "typing",
+          "question": "Vero o Falso: \"Tutti i numeri pari si dividono per 2\"",
+          "answer": "vero",
+          "topic": "Vero o Falso"
+        },
+        {
+          "id": "log-l3-e6",
+          "type": "typing",
+          "question": "Vero o Falso: \"Il numero 5 è pari\"",
+          "answer": "falso",
+          "hint": "I numeri pari finiscono per 0, 2, 4, 6 o 8",
+          "topic": "Vero o Falso"
+        },
+        {
+          "id": "log-l3-e7",
+          "type": "typing",
+          "question": "Vero o Falso: \"Roma è la capitale d'Italia\"",
+          "answer": "vero",
+          "topic": "Vero o Falso"
+        },
+        {
+          "id": "log-l3-e8",
+          "type": "flashcard",
+          "front": "\"Tutti i cani sono mammiferi\" — Vero o Falso?",
+          "back": "VERO. I cani sono mammiferi perché allattano i cuccioli e sono a sangue caldo.",
+          "topic": "Vero o Falso"
+        },
+        {
+          "id": "log-l3-e9",
+          "type": "flashcard",
+          "front": "\"Tutti i mammiferi sono cani\" — Vero o Falso?",
+          "back": "FALSO. Molti altri animali sono mammiferi: gatti, balene, elefanti, esseri umani...",
+          "topic": "Vero o Falso"
+        },
+        {
+          "id": "log-l3-e10",
+          "type": "flashcard",
+          "front": "Come si valuta un'affermazione logica?",
+          "back": "Si controlla se è SEMPRE vera per tutti i casi (Vero) o se esiste anche un solo caso in cui non vale (Falso).",
+          "topic": "Vero o Falso"
+        }
+      ]
+    },
+    {
+      "id": "log-l4",
+      "missionId": "log-mission-4",
+      "title": "Causa ed effetto",
+      "icon": "🔗",
+      "objective": "Riconosco causa ed effetto",
+      "xp": 50,
+      "reward": { "stars": 18, "badge": "Cercatrice di cause" },
+      "exercises": [
+        {
+          "id": "log-l4-e1",
+          "type": "quiz",
+          "question": "Se \"ha piovuto molto\", quale è l'effetto più probabile?",
+          "options": [
+            "C'è il sole",
+            "Le strade sono bagnate",
+            "Fa molto caldo",
+            "Il cielo è blu"
+          ],
+          "correct": 1,
+          "topic": "Causa ed effetto"
+        },
+        {
+          "id": "log-l4-e2",
+          "type": "quiz",
+          "question": "Qual è la causa più probabile se \"la pianta è morta\"?",
+          "options": [
+            "Ha ricevuto troppa luce",
+            "Non ha ricevuto acqua",
+            "Era in un posto caldo",
+            "Ha avuto troppo fertilizzante"
+          ],
+          "correct": 1,
+          "topic": "Causa ed effetto"
+        },
+        {
+          "id": "log-l4-e3",
+          "type": "quiz",
+          "question": "Se \"ho dimenticato l'ombrello\", qual è l'effetto più probabile se poi piove?",
+          "options": [
+            "Sono rimasto a casa",
+            "Mi sono bagnato sotto la pioggia",
+            "Ho trovato un taxi",
+            "Sono partito presto"
+          ],
+          "correct": 1,
+          "topic": "Causa ed effetto"
+        },
+        {
+          "id": "log-l4-e4",
+          "type": "quiz",
+          "question": "Qual è la causa più probabile di \"ho fame\"?",
+          "options": [
+            "Ho mangiato troppo",
+            "Non ho mangiato abbastanza",
+            "Ho dormito molto",
+            "Ho guardato la TV"
+          ],
+          "correct": 1,
+          "topic": "Causa ed effetto"
+        },
+        {
+          "id": "log-l4-e5",
+          "type": "typing",
+          "question": "CAUSA: la temperatura scende sotto 0°C. EFFETTO: l'acqua ___",
+          "answer": "congela",
+          "hint": "Diventa ghiaccio!",
+          "topic": "Causa ed effetto"
+        },
+        {
+          "id": "log-l4-e6",
+          "type": "typing",
+          "question": "EFFETTO: ho preso un bel voto al compito. Qual è la causa? Ho ___",
+          "answer": "studiato",
+          "topic": "Causa ed effetto"
+        },
+        {
+          "id": "log-l4-e7",
+          "type": "typing",
+          "question": "CAUSA: il ghiaccio si scalda. EFFETTO: il ghiaccio si ___",
+          "answer": "scioglie",
+          "topic": "Causa ed effetto"
+        },
+        {
+          "id": "log-l4-e8",
+          "type": "flashcard",
+          "front": "CAUSA: ha piovuto tutta la notte",
+          "back": "EFFETTI possibili: il fiume è esondato / le strade sono allagate / il picnic è stato annullato",
+          "topic": "Causa ed effetto"
+        },
+        {
+          "id": "log-l4-e9",
+          "type": "flashcard",
+          "front": "CAUSA: ho studiato molto",
+          "back": "EFFETTI possibili: ho preso un bel voto / capisco meglio l'argomento / sono più preparato",
+          "topic": "Causa ed effetto"
+        },
+        {
+          "id": "log-l4-e10",
+          "type": "flashcard",
+          "front": "Causa ed Effetto: definizione",
+          "back": "La CAUSA è il motivo per cui qualcosa accade. L'EFFETTO è ciò che succede come conseguenza. La causa viene prima, l'effetto viene dopo.",
+          "topic": "Causa ed effetto"
+        }
+      ]
+    },
+    {
+      "id": "log-l5",
+      "missionId": "log-mission-5",
+      "title": "Problem solving",
+      "icon": "🧩",
+      "objective": "Risolvo semplici problemi logici",
+      "xp": 55,
+      "reward": { "stars": 20, "badge": "Risolutrice di problemi" },
+      "exercises": [
+        {
+          "id": "log-l5-e1",
+          "type": "quiz",
+          "question": "Maria ha 12 caramelle. Ne dà 4 a Paolo e 3 a Lisa. Quante ne restano a Maria?",
+          "options": ["5", "6", "7", "8"],
+          "correct": 0,
+          "topic": "Problemi logici"
+        },
+        {
+          "id": "log-l5-e2",
+          "type": "quiz",
+          "question": "In una scatola ci sono 3 file di 4 palline. Quante palline ci sono in totale?",
+          "options": ["7", "10", "12", "14"],
+          "correct": 2,
+          "topic": "Problemi logici"
+        },
+        {
+          "id": "log-l5-e3",
+          "type": "quiz",
+          "question": "Un treno parte alle 9:00 e arriva dopo 2 ore e 30 minuti. A che ora arriva?",
+          "options": ["11:00", "11:30", "12:00", "10:30"],
+          "correct": 1,
+          "topic": "Problemi con il tempo"
+        },
+        {
+          "id": "log-l5-e4",
+          "type": "quiz",
+          "question": "Luca ha il doppio dei libri di Anna. Anna ha 7 libri. Quanti libri ha Luca?",
+          "options": ["9", "12", "14", "16"],
+          "correct": 2,
+          "topic": "Problemi logici"
+        },
+        {
+          "id": "log-l5-e5",
+          "type": "typing",
+          "question": "Ho 3 scatole con 6 matite ciascuna. Quante matite ho in tutto?",
+          "answer": "18",
+          "hint": "3 × 6 = ?",
+          "topic": "Problemi logici"
+        },
+        {
+          "id": "log-l5-e6",
+          "type": "typing",
+          "question": "5 bambini hanno 4 figurine ciascuno. Quante figurine in totale?",
+          "answer": "20",
+          "hint": "5 × 4 = ?",
+          "topic": "Problemi logici"
+        },
+        {
+          "id": "log-l5-e7",
+          "type": "typing",
+          "question": "Un giardino è lungo 8 m e largo 5 m. Qual è il perimetro? Scrivi solo il numero.",
+          "answer": "26",
+          "hint": "Perimetro = (lunghezza + larghezza) × 2",
+          "topic": "Problemi geometrici"
+        },
+        {
+          "id": "log-l5-e8",
+          "type": "flashcard",
+          "front": "Strategia: Leggi, Pianifica, Risolvi, Controlla",
+          "back": "1. LEGGI il problema con attenzione. 2. PIANIFICA: cosa devo fare? 3. RISOLVI con i calcoli. 4. CONTROLLA se la risposta ha senso.",
+          "topic": "Strategie di problem solving"
+        },
+        {
+          "id": "log-l5-e9",
+          "type": "flashcard",
+          "front": "Strategia: Disegna il problema",
+          "back": "Disegnare uno schema o un grafico aiuta a visualizzare il problema e trovare la soluzione più facilmente.",
+          "topic": "Strategie di problem solving"
+        },
+        {
+          "id": "log-l5-e10",
+          "type": "flashcard",
+          "front": "Strategia: Torna indietro",
+          "back": "Se conosci il risultato finale, puoi procedere al contrario per trovare i dati mancanti. Es: il doppio di un numero è 16 → 16 ÷ 2 = 8.",
+          "topic": "Strategie di problem solving"
+        }
+      ]
+    }
+  ]
+}

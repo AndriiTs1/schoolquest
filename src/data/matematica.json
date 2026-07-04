@@ -1,0 +1,424 @@
+{
+  "subject": "matematica",
+  "title": "Matematica",
+  "icon": "🔢",
+  "color": "#9333ea",
+  "lessons": [
+    {
+      "id": "mat-l1",
+      "missionId": "mat-mission-1",
+      "title": "Numeri fino a 1000",
+      "icon": "🔢",
+      "objective": "Leggo e scrivo i numeri fino a 1000",
+      "xp": 50,
+      "reward": { "stars": 15, "badge": "Esperta dei numeri" },
+      "exercises": [
+        {
+          "id": "mat-l1-e1",
+          "type": "quiz",
+          "question": "Quanto vale la cifra 4 nel numero 457?",
+          "options": ["400", "40", "4", "4000"],
+          "correct": 0,
+          "topic": "Valore posizionale"
+        },
+        {
+          "id": "mat-l1-e2",
+          "type": "quiz",
+          "question": "Quale numero viene subito dopo 699?",
+          "options": ["700", "690", "710", "698"],
+          "correct": 0,
+          "topic": "Successione di numeri"
+        },
+        {
+          "id": "mat-l1-e3",
+          "type": "typing",
+          "question": "Scrivi in cifre: duecentonovantasette",
+          "answer": "297",
+          "topic": "Scrittura dei numeri"
+        },
+        {
+          "id": "mat-l1-e4",
+          "type": "typing",
+          "question": "Qual è il numero con 3 centinaia, 5 decine e 2 unità?",
+          "answer": "352",
+          "hint": "centinaia × 100, decine × 10, unità × 1",
+          "topic": "Centinaia, decine, unità"
+        },
+        {
+          "id": "mat-l1-e5",
+          "type": "quiz",
+          "question": "Quale di questi numeri è il più grande?",
+          "options": ["589", "598", "895", "859"],
+          "correct": 2,
+          "topic": "Ordinamento dei numeri"
+        },
+        {
+          "id": "mat-l1-e6",
+          "type": "flashcard",
+          "front": "Come si scompone il numero 743?",
+          "back": "7 centinaia + 4 decine + 3 unità = 700 + 40 + 3",
+          "topic": "Scomposizione dei numeri"
+        },
+        {
+          "id": "mat-l1-e7",
+          "type": "typing",
+          "question": "Quante decine ci sono nel numero 480?",
+          "answer": "48",
+          "hint": "480 = quante volte 10?",
+          "topic": "Decine e centinaia"
+        },
+        {
+          "id": "mat-l1-e8",
+          "type": "flashcard",
+          "front": "Come si ordinano i numeri fino a 1000?",
+          "back": "Si confrontano prima le centinaia, poi le decine, poi le unità. Es: 756 > 748 perché 5 > 4 alle decine.",
+          "topic": "Ordinamento dei numeri"
+        },
+        {
+          "id": "mat-l1-e9",
+          "type": "quiz",
+          "question": "Quale numero si trova esattamente tra 345 e 347?",
+          "options": ["344", "346", "348", "350"],
+          "correct": 1,
+          "topic": "Successione di numeri"
+        },
+        {
+          "id": "mat-l1-e10",
+          "type": "typing",
+          "question": "Scrivi in cifre: ottocentoundici",
+          "answer": "811",
+          "topic": "Scrittura dei numeri"
+        }
+      ]
+    },
+    {
+      "id": "mat-l2",
+      "missionId": "mat-mission-2",
+      "title": "Moltiplicazioni a due cifre",
+      "icon": "✖️",
+      "objective": "Moltiplico numeri a due cifre per una cifra",
+      "xp": 60,
+      "reward": { "stars": 20, "badge": "Calcolatrice veloce" },
+      "exercises": [
+        {
+          "id": "mat-l2-e1",
+          "type": "quiz",
+          "question": "Quanto fa 23 × 4?",
+          "options": ["82", "92", "72", "84"],
+          "correct": 1,
+          "topic": "Moltiplicazione a due cifre"
+        },
+        {
+          "id": "mat-l2-e2",
+          "type": "quiz",
+          "question": "Quanto fa 15 × 3?",
+          "options": ["45", "35", "55", "40"],
+          "correct": 0,
+          "topic": "Moltiplicazione a due cifre"
+        },
+        {
+          "id": "mat-l2-e3",
+          "type": "quiz",
+          "question": "Quanto fa 32 × 3?",
+          "options": ["95", "96", "86", "106"],
+          "correct": 1,
+          "topic": "Moltiplicazione a due cifre"
+        },
+        {
+          "id": "mat-l2-e4",
+          "type": "quiz",
+          "question": "Quale operazione dà come risultato 70?",
+          "options": ["7 × 10", "7 + 10", "7 × 7", "70 − 10"],
+          "correct": 0,
+          "topic": "Moltiplicazione per 10"
+        },
+        {
+          "id": "mat-l2-e5",
+          "type": "typing",
+          "question": "Quanto fa 12 × 5?",
+          "answer": "60",
+          "topic": "Moltiplicazione a due cifre"
+        },
+        {
+          "id": "mat-l2-e6",
+          "type": "typing",
+          "question": "Quanto fa 21 × 4?",
+          "answer": "84",
+          "topic": "Moltiplicazione a due cifre"
+        },
+        {
+          "id": "mat-l2-e7",
+          "type": "typing",
+          "question": "Quanto fa 11 × 7?",
+          "answer": "77",
+          "topic": "Tabelline"
+        },
+        {
+          "id": "mat-l2-e8",
+          "type": "flashcard",
+          "front": "Come moltiplichi un numero a due cifre per una cifra?",
+          "back": "Moltiplica prima le unità, poi le decine. Es: 23 × 4 → 3×4=12 (scrivi 2, riporta 1), poi 2×4=8+1=9. Risultato: 92.",
+          "topic": "Moltiplicazione a due cifre"
+        },
+        {
+          "id": "mat-l2-e9",
+          "type": "flashcard",
+          "front": "Regola della moltiplicazione per 10",
+          "back": "Quando moltiplichi per 10, aggiungi uno zero alla fine del numero. Es: 34 × 10 = 340",
+          "topic": "Moltiplicazione per 10"
+        },
+        {
+          "id": "mat-l2-e10",
+          "type": "typing",
+          "question": "Quanto fa 8 × 10?",
+          "answer": "80",
+          "topic": "Moltiplicazione per 10"
+        }
+      ]
+    },
+    {
+      "id": "mat-l3",
+      "missionId": "mat-mission-3",
+      "title": "Divisioni con resto",
+      "icon": "➗",
+      "objective": "Divido numeri e trovo il resto",
+      "xp": 60,
+      "reward": { "stars": 20, "badge": "Maestra del resto" },
+      "exercises": [
+        {
+          "id": "mat-l3-e1",
+          "type": "quiz",
+          "question": "Quanto fa 17 ÷ 3?",
+          "options": ["5 resto 2", "6 resto 1", "4 resto 5", "5 resto 3"],
+          "correct": 0,
+          "topic": "Divisione con resto"
+        },
+        {
+          "id": "mat-l3-e2",
+          "type": "quiz",
+          "question": "Quanto fa 25 ÷ 4?",
+          "options": ["6 resto 1", "5 resto 5", "7 resto 3", "6 resto 4"],
+          "correct": 0,
+          "topic": "Divisione con resto"
+        },
+        {
+          "id": "mat-l3-e3",
+          "type": "quiz",
+          "question": "Quanto fa 20 ÷ 4?",
+          "options": ["4", "5", "6", "8"],
+          "correct": 1,
+          "topic": "Divisione esatta"
+        },
+        {
+          "id": "mat-l3-e4",
+          "type": "quiz",
+          "question": "Quale moltiplicazione aiuta a calcolare 28 ÷ 7?",
+          "options": ["7 × 4 = 28", "7 × 3 = 21", "7 × 5 = 35", "4 × 8 = 32"],
+          "correct": 0,
+          "topic": "Divisione e moltiplicazione"
+        },
+        {
+          "id": "mat-l3-e5",
+          "type": "typing",
+          "question": "Quanto fa 15 ÷ 5?",
+          "answer": "3",
+          "topic": "Divisione esatta"
+        },
+        {
+          "id": "mat-l3-e6",
+          "type": "typing",
+          "question": "Quanto fa 24 ÷ 6?",
+          "answer": "4",
+          "topic": "Divisione esatta"
+        },
+        {
+          "id": "mat-l3-e7",
+          "type": "typing",
+          "question": "Quanto fa 30 ÷ 5?",
+          "answer": "6",
+          "topic": "Divisione esatta"
+        },
+        {
+          "id": "mat-l3-e8",
+          "type": "flashcard",
+          "front": "Che cos'è il quoziente?",
+          "back": "Il quoziente è il risultato intero di una divisione. Es: 12 ÷ 3 = 4. Il 4 è il quoziente.",
+          "topic": "Divisione con resto"
+        },
+        {
+          "id": "mat-l3-e9",
+          "type": "flashcard",
+          "front": "Che cos'è il resto?",
+          "back": "Il resto è ciò che avanza dopo la divisione. Es: 17 ÷ 5 = 3 resto 2 (perché 3×5=15, e 17−15=2).",
+          "topic": "Divisione con resto"
+        }
+      ]
+    },
+    {
+      "id": "mat-l4",
+      "missionId": "mat-mission-4",
+      "title": "Frazioni semplici",
+      "icon": "🍕",
+      "objective": "Capisco e uso le frazioni semplici",
+      "xp": 70,
+      "reward": { "stars": 25, "badge": "Esperta di frazioni" },
+      "exercises": [
+        {
+          "id": "mat-l4-e1",
+          "type": "quiz",
+          "question": "Cosa indica il numeratore di una frazione?",
+          "options": ["Le parti prese", "Le parti totali", "Il risultato della divisione", "Il denominatore"],
+          "correct": 0,
+          "topic": "Numeratore e denominatore"
+        },
+        {
+          "id": "mat-l4-e2",
+          "type": "quiz",
+          "question": "Quanto fa 1/2 di 20?",
+          "options": ["5", "10", "15", "8"],
+          "correct": 1,
+          "topic": "Metà di un numero"
+        },
+        {
+          "id": "mat-l4-e3",
+          "type": "quiz",
+          "question": "Quanto fa 1/4 di 24?",
+          "options": ["4", "6", "8", "12"],
+          "correct": 1,
+          "topic": "Quarto di un numero"
+        },
+        {
+          "id": "mat-l4-e4",
+          "type": "quiz",
+          "question": "Quale frazione è più grande?",
+          "options": ["1/4", "1/2", "Sono uguali", "Dipende dal numero"],
+          "correct": 1,
+          "topic": "Confronto di frazioni"
+        },
+        {
+          "id": "mat-l4-e5",
+          "type": "typing",
+          "question": "Quanto fa la metà di 18?",
+          "answer": "9",
+          "topic": "Metà di un numero"
+        },
+        {
+          "id": "mat-l4-e6",
+          "type": "typing",
+          "question": "Quanto fa un quarto di 12?",
+          "answer": "3",
+          "topic": "Quarto di un numero"
+        },
+        {
+          "id": "mat-l4-e7",
+          "type": "typing",
+          "question": "Quanto fa un terzo di 9?",
+          "answer": "3",
+          "topic": "Terzo di un numero"
+        },
+        {
+          "id": "mat-l4-e8",
+          "type": "flashcard",
+          "front": "Che cos'è una frazione?",
+          "back": "Una frazione rappresenta una parte di un intero. Il numero sopra (numeratore) indica le parti prese, quello sotto (denominatore) le parti totali.",
+          "topic": "Concetto di frazione"
+        },
+        {
+          "id": "mat-l4-e9",
+          "type": "flashcard",
+          "front": "Come si legge 3/4?",
+          "back": "Si legge 'tre quarti'. Significa 3 parti prese su 4 totali. Es: una pizza divisa in 4 fette, ne prendi 3.",
+          "topic": "Lettura delle frazioni"
+        }
+      ]
+    },
+    {
+      "id": "mat-l5",
+      "missionId": "mat-mission-5",
+      "title": "Perimetro e area",
+      "icon": "📐",
+      "objective": "Calcolo perimetro e area di rettangoli e quadrati",
+      "xp": 70,
+      "reward": { "stars": 25, "badge": "Geometra in erba" },
+      "exercises": [
+        {
+          "id": "mat-l5-e1",
+          "type": "quiz",
+          "question": "Qual è il perimetro di un quadrato con lato 5 cm?",
+          "options": ["20 cm", "25 cm", "15 cm", "10 cm"],
+          "correct": 0,
+          "topic": "Perimetro del quadrato"
+        },
+        {
+          "id": "mat-l5-e2",
+          "type": "quiz",
+          "question": "Qual è il perimetro di un rettangolo con base 6 cm e altezza 4 cm?",
+          "options": ["20 cm", "24 cm", "10 cm", "22 cm"],
+          "correct": 0,
+          "topic": "Perimetro del rettangolo"
+        },
+        {
+          "id": "mat-l5-e3",
+          "type": "quiz",
+          "question": "Qual è l'area di un rettangolo con base 3 cm e altezza 5 cm?",
+          "options": ["15 cm²", "16 cm²", "8 cm²", "30 cm²"],
+          "correct": 0,
+          "topic": "Area del rettangolo"
+        },
+        {
+          "id": "mat-l5-e4",
+          "type": "quiz",
+          "question": "In quali unità si misura l'area?",
+          "options": ["cm²", "cm", "m", "kg"],
+          "correct": 0,
+          "topic": "Unità di misura"
+        },
+        {
+          "id": "mat-l5-e5",
+          "type": "typing",
+          "question": "Calcola il perimetro di un quadrato con lato 7 cm. Scrivi solo il numero.",
+          "answer": "28",
+          "hint": "Perimetro quadrato = lato × 4",
+          "topic": "Perimetro del quadrato"
+        },
+        {
+          "id": "mat-l5-e6",
+          "type": "typing",
+          "question": "Calcola l'area di un rettangolo con base 6 cm e altezza 3 cm. Scrivi solo il numero.",
+          "answer": "18",
+          "hint": "Area = base × altezza",
+          "topic": "Area del rettangolo"
+        },
+        {
+          "id": "mat-l5-e7",
+          "type": "typing",
+          "question": "Un rettangolo ha base 8 cm e altezza 5 cm. Qual è il suo perimetro? Scrivi solo il numero.",
+          "answer": "26",
+          "hint": "Perimetro = (base + altezza) × 2",
+          "topic": "Perimetro del rettangolo"
+        },
+        {
+          "id": "mat-l5-e8",
+          "type": "flashcard",
+          "front": "Formula del perimetro del rettangolo",
+          "back": "P = (base + altezza) × 2. Es: rettangolo 5×3 cm → P = (5+3)×2 = 16 cm",
+          "topic": "Perimetro del rettangolo"
+        },
+        {
+          "id": "mat-l5-e9",
+          "type": "flashcard",
+          "front": "Formula dell'area del rettangolo",
+          "back": "A = base × altezza. Es: rettangolo 5×3 cm → A = 5×3 = 15 cm². L'area si misura in cm².",
+          "topic": "Area del rettangolo"
+        },
+        {
+          "id": "mat-l5-e10",
+          "type": "flashcard",
+          "front": "Perimetro vs Area: qual è la differenza?",
+          "back": "Il perimetro misura il bordo (il contorno) della figura in cm. L'area misura la superficie interna in cm².",
+          "topic": "Perimetro e area"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "subject": "informatica",
+  "title": "Informatica",
+  "icon": "💻",
+  "color": "#3b82f6",
+  "lessons": [
+    {
+      "id": "inf-l1",
+      "missionId": "inf-mission-1",
+      "title": "Cos'è un computer?",
+      "icon": "💻",
+      "objective": "Conosco le parti principali di un computer",
+      "xp": 40,
+      "reward": { "stars": 12, "badge": "Conoscitrice del computer" },
+      "exercises": [
+        {
+          "id": "inf-l1-e1",
+          "type": "quiz",
+          "question": "Quale parte del computer viene chiamata il suo 'cervello'?",
+          "options": ["Monitor", "Hard Disk", "CPU / Processore", "RAM"],
+          "correct": 2,
+          "topic": "Componenti del computer"
+        },
+        {
+          "id": "inf-l1-e2",
+          "type": "quiz",
+          "question": "Quale componente conserva i dati in modo permanente, anche quando il computer è spento?",
+          "options": ["RAM", "CPU", "Monitor", "Hard Disk"],
+          "correct": 3,
+          "topic": "Componenti del computer"
+        },
+        {
+          "id": "inf-l1-e3",
+          "type": "quiz",
+          "question": "Quale componente mostra immagini, testi e video sullo schermo?",
+          "options": ["Tastiera", "Mouse", "Monitor", "Stampante"],
+          "correct": 2,
+          "topic": "Componenti del computer"
+        },
+        {
+          "id": "inf-l1-e4",
+          "type": "quiz",
+          "question": "A cosa serve la RAM?",
+          "options": ["Stampare documenti", "Memoria temporanea mentre il computer lavora", "Connettersi a Internet", "Visualizzare le immagini"],
+          "correct": 1,
+          "topic": "Componenti del computer"
+        },
+        {
+          "id": "inf-l1-e5",
+          "type": "typing",
+          "question": "Come si chiama il dispositivo che usiamo per scrivere testo nel computer?",
+          "answer": "tastiera",
+          "topic": "Componenti del computer"
+        },
+        {
+          "id": "inf-l1-e6",
+          "type": "typing",
+          "question": "Scrivi il nome della parte che elabora tutte le istruzioni del computer (una parola)",
+          "answer": "processore",
+          "hint": "È il 'cervello' del computer",
+          "topic": "Componenti del computer"
+        },
+        {
+          "id": "inf-l1-e7",
+          "type": "typing",
+          "question": "Come si chiama il piccolo dispositivo che si usa per muovere il cursore sullo schermo?",
+          "answer": "mouse",
+          "topic": "Componenti del computer"
+        },
+        {
+          "id": "inf-l1-e8",
+          "type": "flashcard",
+          "front": "Monitor",
+          "back": "Lo schermo del computer. Mostra testi, immagini e video. È un dispositivo di OUTPUT.",
+          "topic": "Componenti del computer"
+        },
+        {
+          "id": "inf-l1-e9",
+          "type": "flashcard",
+          "front": "CPU / Processore",
+          "back": "Il 'cervello' del computer. Esegue tutte le istruzioni e calcola le operazioni. CPU = Central Processing Unit.",
+          "topic": "Componenti del computer"
+        },
+        {
+          "id": "inf-l1-e10",
+          "type": "flashcard",
+          "front": "Hard Disk e RAM",
+          "back": "Hard Disk: memoria permanente (conserva tutto anche spento). RAM: memoria temporanea (si svuota quando si spegne).",
+          "topic": "Componenti del computer"
+        }
+      ]
+    },
+    {
+      "id": "inf-l2",
+      "missionId": "inf-mission-2",
+      "title": "Input e Output",
+      "icon": "⌨️",
+      "objective": "Distinguo dispositivi di input e output",
+      "xp": 45,
+      "reward": { "stars": 15, "badge": "Esperta di I/O" },
+      "exercises": [
+        {
+          "id": "inf-l2-e1",
+          "type": "quiz",
+          "question": "La tastiera è un dispositivo di input o di output?",
+          "options": ["Output", "Input", "Entrambi", "Nessuno dei due"],
+          "correct": 1,
+          "topic": "Input e Output"
+        },
+        {
+          "id": "inf-l2-e2",
+          "type": "quiz",
+          "question": "La stampante è un dispositivo di input o di output?",
+          "options": ["Input", "Output", "Entrambi", "Nessuno dei due"],
+          "correct": 1,
+          "topic": "Input e Output"
+        },
+        {
+          "id": "inf-l2-e3",
+          "type": "quiz",
+          "question": "Il monitor è un dispositivo di input o di output?",
+          "options": ["Input", "Output", "Entrambi", "Nessuno dei due"],
+          "correct": 1,
+          "topic": "Input e Output"
+        },
+        {
+          "id": "inf-l2-e4",
+          "type": "quiz",
+          "question": "Quale di questi è un dispositivo di INPUT?",
+          "options": ["Monitor", "Stampante", "Mouse", "Casse audio"],
+          "correct": 2,
+          "topic": "Input e Output"
+        },
+        {
+          "id": "inf-l2-e5",
+          "type": "typing",
+          "question": "La tastiera è un dispositivo di 'input' o 'output'?",
+          "answer": "input",
+          "topic": "Input e Output"
+        },
+        {
+          "id": "inf-l2-e6",
+          "type": "typing",
+          "question": "La stampante è un dispositivo di 'input' o 'output'?",
+          "answer": "output",
+          "topic": "Input e Output"
+        },
+        {
+          "id": "inf-l2-e7",
+          "type": "typing",
+          "question": "Il monitor è un dispositivo di 'input' o 'output'?",
+          "answer": "output",
+          "topic": "Input e Output"
+        },
+        {
+          "id": "inf-l2-e8",
+          "type": "flashcard",
+          "front": "Dispositivi di INPUT",
+          "back": "Permettono di inserire dati nel computer. Esempi: tastiera, mouse, microfono, scanner, webcam.",
+          "topic": "Input e Output"
+        },
+        {
+          "id": "inf-l2-e9",
+          "type": "flashcard",
+          "front": "Dispositivi di OUTPUT",
+          "back": "Permettono al computer di comunicare risultati all'utente. Esempi: monitor, stampante, casse audio.",
+          "topic": "Input e Output"
+        },
+        {
+          "id": "inf-l2-e10",
+          "type": "flashcard",
+          "front": "INPUT vs OUTPUT",
+          "back": "INPUT = informazioni che entrano nel computer (dall'utente al computer). OUTPUT = informazioni che escono dal computer (dal computer all'utente).",
+          "topic": "Input e Output"
+        }
+      ]
+    },
+    {
+      "id": "inf-l3",
+      "missionId": "inf-mission-3",
+      "title": "Gli algoritmi",
+      "icon": "🔄",
+      "objective": "Capisco cosa è un algoritmo",
+      "xp": 50,
+      "reward": { "stars": 18, "badge": "Algoritmica" },
+      "exercises": [
+        {
+          "id": "inf-l3-e1",
+          "type": "quiz",
+          "question": "Cos'è un algoritmo?",
+          "options": ["Un tipo di computer", "Una serie di istruzioni per risolvere un problema", "Un linguaggio di programmazione", "Un errore nel codice"],
+          "correct": 1,
+          "topic": "Algoritmi"
+        },
+        {
+          "id": "inf-l3-e2",
+          "type": "quiz",
+          "question": "Quale di questi NON è una caratteristica degli algoritmi?",
+          "options": ["Sequenza", "Casualità", "Selezione", "Ripetizione"],
+          "correct": 1,
+          "topic": "Proprietà degli algoritmi"
+        },
+        {
+          "id": "inf-l3-e3",
+          "type": "quiz",
+          "question": "Cosa fa un LOOP (ripetizione) in un algoritmo?",
+          "options": ["Sceglie tra due opzioni", "Ripete istruzioni più volte", "Ferma il programma", "Inizia il programma"],
+          "correct": 1,
+          "topic": "Ripetizione"
+        },
+        {
+          "id": "inf-l3-e4",
+          "type": "quiz",
+          "question": "Cosa si intende per 'selezione' in un algoritmo?",
+          "options": ["Una lista di istruzioni in ordine", "Una scelta tra due percorsi diversi (SE... ALLORA...)", "Una ripetizione di azioni", "Un errore nel codice"],
+          "correct": 1,
+          "topic": "Selezione"
+        },
+        {
+          "id": "inf-l3-e5",
+          "type": "typing",
+          "question": "Un algoritmo è una serie di ___ per risolvere un problema (scrivi una parola)",
+          "answer": "istruzioni",
+          "topic": "Algoritmi"
+        },
+        {
+          "id": "inf-l3-e6",
+          "type": "typing",
+          "question": "Quando si ripete un gruppo di azioni più volte, si usa una struttura di ___",
+          "answer": "ripetizione",
+          "hint": "In inglese si chiama 'loop'",
+          "topic": "Ripetizione"
+        },
+        {
+          "id": "inf-l3-e7",
+          "type": "typing",
+          "question": "La struttura 'SE piove ALLORA prendo l'ombrello' è un esempio di ___",
+          "answer": "selezione",
+          "hint": "Sceglie tra due strade diverse",
+          "topic": "Selezione"
+        },
+        {
+          "id": "inf-l3-e8",
+          "type": "flashcard",
+          "front": "Sequenza",
+          "back": "Le istruzioni si eseguono una dopo l'altra, in ordine. Come una ricetta di cucina: prima scalda il forno, poi mescola gli ingredienti...",
+          "topic": "Sequenza"
+        },
+        {
+          "id": "inf-l3-e9",
+          "type": "flashcard",
+          "front": "Selezione",
+          "back": "Il programma sceglie tra due strade. Esempio: SE piove ALLORA prendo l'ombrello, ALTRIMENTI esco senza.",
+          "topic": "Selezione"
+        },
+        {
+          "id": "inf-l3-e10",
+          "type": "flashcard",
+          "front": "Ripetizione (Loop)",
+          "back": "Un gruppo di istruzioni che si ripete più volte. Esempio in Scratch: 'ripeti 10 volte → muovi di 10 passi'.",
+          "topic": "Ripetizione"
+        }
+      ]
+    },
+    {
+      "id": "inf-l4",
+      "missionId": "inf-mission-4",
+      "title": "Internet e sicurezza",
+      "icon": "🌐",
+      "objective": "Uso Internet in modo sicuro",
+      "xp": 50,
+      "reward": { "stars": 18, "badge": "Navigatrice sicura" },
+      "exercises": [
+        {
+          "id": "inf-l4-e1",
+          "type": "quiz",
+          "question": "Devi condividere la tua password con gli amici?",
+          "options": ["Sì, sempre", "Solo con i migliori amici", "No, mai", "Solo ai genitori"],
+          "correct": 2,
+          "topic": "Sicurezza online"
+        },
+        {
+          "id": "inf-l4-e2",
+          "type": "quiz",
+          "question": "Quale di queste è una password SICURA?",
+          "options": ["il tuo nome", "una parola semplice", "Ev@2026!Scuola", "la tua data di nascita"],
+          "correct": 2,
+          "topic": "Password sicure"
+        },
+        {
+          "id": "inf-l4-e3",
+          "type": "quiz",
+          "question": "Se qualcuno online ti chiede il tuo indirizzo di casa, cosa fai?",
+          "options": ["Rispondo subito", "Lo dico a un adulto e non rispondo", "Condivido solo con quell'amico", "È uguale, non importa"],
+          "correct": 1,
+          "topic": "Sicurezza online"
+        },
+        {
+          "id": "inf-l4-e4",
+          "type": "quiz",
+          "question": "Quale di questi NON è un comportamento sicuro online?",
+          "options": ["Usare password forti", "Condividere la password con tutti", "Parlare con i genitori di problemi online", "Chiudere siti sospetti"],
+          "correct": 1,
+          "topic": "Sicurezza online"
+        },
+        {
+          "id": "inf-l4-e5",
+          "type": "typing",
+          "question": "Devi condividere la tua password con gli amici? Rispondi 'si' o 'no'",
+          "answer": "no",
+          "topic": "Password sicure"
+        },
+        {
+          "id": "inf-l4-e6",
+          "type": "typing",
+          "question": "Se qualcosa online ti mette a disagio, a chi devi dirlo? (due parole)",
+          "answer": "un adulto",
+          "hint": "Un genitore, un insegnante o un familiare",
+          "topic": "Sicurezza online"
+        },
+        {
+          "id": "inf-l4-e7",
+          "type": "typing",
+          "question": "Una buona password deve essere lunga e contenere numeri, lettere e ___",
+          "answer": "simboli",
+          "topic": "Password sicure"
+        },
+        {
+          "id": "inf-l4-e8",
+          "type": "flashcard",
+          "front": "Regola 1: Password sicura",
+          "back": "Usa almeno 8 caratteri: lettere maiuscole e minuscole, numeri e simboli. Non usare il tuo nome o data di nascita!",
+          "topic": "Password sicure"
+        },
+        {
+          "id": "inf-l4-e9",
+          "type": "flashcard",
+          "front": "Regola 2: Informazioni personali",
+          "back": "Non condividere mai online: indirizzo di casa, numero di telefono, nome della scuola, foto senza il permesso dei genitori.",
+          "topic": "Sicurezza online"
+        },
+        {
+          "id": "inf-l4-e10",
+          "type": "flashcard",
+          "front": "Regola 3: Persone sconosciute online",
+          "back": "Non parlare con sconosciuti online. Se qualcuno ti fa stare a disagio, chiudi subito e parla con un adulto di fiducia.",
+          "topic": "Sicurezza online"
+        }
+      ]
+    },
+    {
+      "id": "inf-l5",
+      "missionId": "inf-mission-5",
+      "title": "Il coding",
+      "icon": "👾",
+      "objective": "Capisco i concetti base del coding",
+      "xp": 55,
+      "reward": { "stars": 20, "badge": "Mini programmatrice" },
+      "exercises": [
+        {
+          "id": "inf-l5-e1",
+          "type": "quiz",
+          "question": "Cosa fa un loop (ciclo) in un programma?",
+          "options": ["Ferma il programma", "Ripete istruzioni più volte", "Mostra un errore", "Inizia il programma"],
+          "correct": 1,
+          "topic": "Concetti di coding"
+        },
+        {
+          "id": "inf-l5-e2",
+          "type": "quiz",
+          "question": "Cos'è un 'bug' in informatica?",
+          "options": ["Un insetto nel computer", "Un errore nel programma", "Un tipo di algoritmo", "Un linguaggio di codice"],
+          "correct": 1,
+          "topic": "Bug e debugging"
+        },
+        {
+          "id": "inf-l5-e3",
+          "type": "quiz",
+          "question": "Cosa significa 'debugging'?",
+          "options": ["Scrivere nuovo codice", "Trovare e correggere errori nel codice", "Cancellare il programma", "Aggiungere un loop"],
+          "correct": 1,
+          "topic": "Bug e debugging"
+        },
+        {
+          "id": "inf-l5-e4",
+          "type": "quiz",
+          "question": "Cos'è una 'variabile' nel coding?",
+          "options": ["Un tipo di loop", "Un errore nel codice", "Un contenitore che salva un valore", "Un linguaggio di programmazione"],
+          "correct": 2,
+          "topic": "Variabili"
+        },
+        {
+          "id": "inf-l5-e5",
+          "type": "typing",
+          "question": "Come si chiama un errore nel codice di un programma?",
+          "answer": "bug",
+          "topic": "Bug e debugging"
+        },
+        {
+          "id": "inf-l5-e6",
+          "type": "typing",
+          "question": "Come si chiama il processo di trovare e correggere i bug?",
+          "answer": "debugging",
+          "topic": "Bug e debugging"
+        },
+        {
+          "id": "inf-l5-e7",
+          "type": "typing",
+          "question": "Un blocco di istruzioni che si ripete è chiamato ___ (in inglese)",
+          "answer": "loop",
+          "hint": "È anche chiamato 'ciclo' in italiano",
+          "topic": "Concetti di coding"
+        },
+        {
+          "id": "inf-l5-e8",
+          "type": "flashcard",
+          "front": "Loop (Ciclo)",
+          "back": "Un blocco di istruzioni che si ripete finché una condizione è vera. Esempio in Scratch: 'ripeti 10 volte → muovi avanti di 10 passi'.",
+          "topic": "Concetti di coding"
+        },
+        {
+          "id": "inf-l5-e9",
+          "type": "flashcard",
+          "front": "Bug",
+          "back": "Un errore nel codice che causa comportamenti inaspettati. La parola 'bug' (insetto) viene da un vero insetto trovato in un computer nel 1947!",
+          "topic": "Bug e debugging"
+        },
+        {
+          "id": "inf-l5-e10",
+          "type": "flashcard",
+          "front": "Variabile",
+          "back": "Un 'contenitore' che salva un valore che può cambiare. Esempio: punteggio = 0, poi dopo un goal: punteggio = punteggio + 1 = 1.",
+          "topic": "Variabili"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "subject": "francais",
+  "title": "Français",
+  "icon": "🇫🇷",
+  "color": "#2563eb",
+  "lessons": [
+    {
+      "id": "fra-l1",
+      "missionId": "fra-mission-1",
+      "title": "Bonjour! Les salutations",
+      "icon": "👋",
+      "objective": "Imparo i saluti di base in francese",
+      "xp": 40,
+      "reward": { "stars": 15, "badge": "Salutations!" },
+      "exercises": [
+        {
+          "id": "fra-l1-e1",
+          "type": "quiz",
+          "question": "Come si traduce 'Bonjour' in italiano?",
+          "options": ["Buongiorno", "Arrivederci", "Grazie", "Prego"],
+          "correct": 0,
+          "topic": "Saluti francesi"
+        },
+        {
+          "id": "fra-l1-e2",
+          "type": "quiz",
+          "question": "Come si traduce 'Au revoir' in italiano?",
+          "options": ["Buonanotte", "Arrivederci", "Grazie", "Per favore"],
+          "correct": 1,
+          "topic": "Saluti francesi"
+        },
+        {
+          "id": "fra-l1-e3",
+          "type": "quiz",
+          "question": "Come si dice 'Grazie' in francese?",
+          "options": ["S'il vous plaît", "Bonjour", "Merci", "Salut"],
+          "correct": 2,
+          "topic": "Saluti francesi"
+        },
+        {
+          "id": "fra-l1-e4",
+          "type": "quiz",
+          "question": "Come si dice 'Ciao' (informale) in francese?",
+          "options": ["Bonjour", "Salut", "Au revoir", "Merci"],
+          "correct": 1,
+          "topic": "Saluti francesi"
+        },
+        {
+          "id": "fra-l1-e5",
+          "type": "typing",
+          "question": "Scrivi in francese: 'Buongiorno'",
+          "answer": "Bonjour",
+          "hint": "Si usa per salutare di giorno in modo formale",
+          "topic": "Saluti francesi"
+        },
+        {
+          "id": "fra-l1-e6",
+          "type": "typing",
+          "question": "Scrivi in francese: 'Grazie'",
+          "answer": "Merci",
+          "topic": "Saluti francesi"
+        },
+        {
+          "id": "fra-l1-e7",
+          "type": "typing",
+          "question": "Scrivi in francese: 'Ciao' (saluto informale)",
+          "answer": "Salut",
+          "topic": "Saluti francesi"
+        },
+        {
+          "id": "fra-l1-e8",
+          "type": "typing",
+          "question": "Scrivi in francese: 'Arrivederci'",
+          "answer": "Au revoir",
+          "topic": "Saluti francesi"
+        },
+        {
+          "id": "fra-l1-e9",
+          "type": "flashcard",
+          "front": "Bonjour / Bonsoir",
+          "back": "Buongiorno / Buonasera",
+          "topic": "Saluti francesi"
+        },
+        {
+          "id": "fra-l1-e10",
+          "type": "flashcard",
+          "front": "S'il vous plaît / Merci beaucoup",
+          "back": "Per favore (formale) / Grazie mille",
+          "topic": "Saluti francesi"
+        }
+      ]
+    },
+    {
+      "id": "fra-l2",
+      "missionId": "fra-mission-2",
+      "title": "Les chiffres 1-20",
+      "icon": "🔢",
+      "objective": "Imparo i numeri da 1 a 20 in francese",
+      "xp": 45,
+      "reward": { "stars": 15, "badge": "Petite comptable" },
+      "exercises": [
+        {
+          "id": "fra-l2-e1",
+          "type": "quiz",
+          "question": "Come si dice '5' in francese?",
+          "options": ["quatre", "cinq", "six", "sept"],
+          "correct": 1,
+          "topic": "Numeri in francese"
+        },
+        {
+          "id": "fra-l2-e2",
+          "type": "quiz",
+          "question": "Come si dice '10' in francese?",
+          "options": ["neuf", "dix", "onze", "huit"],
+          "correct": 1,
+          "topic": "Numeri in francese"
+        },
+        {
+          "id": "fra-l2-e3",
+          "type": "quiz",
+          "question": "Cosa significa 'quinze' in italiano?",
+          "options": ["dodici", "tredici", "quattordici", "quindici"],
+          "correct": 3,
+          "topic": "Numeri in francese"
+        },
+        {
+          "id": "fra-l2-e4",
+          "type": "quiz",
+          "question": "Come si dice '20' in francese?",
+          "options": ["dix-huit", "dix-neuf", "vingt", "seize"],
+          "correct": 2,
+          "topic": "Numeri in francese"
+        },
+        {
+          "id": "fra-l2-e5",
+          "type": "typing",
+          "question": "Scrivi in francese il numero 1",
+          "answer": "un",
+          "topic": "Numeri in francese"
+        },
+        {
+          "id": "fra-l2-e6",
+          "type": "typing",
+          "question": "Scrivi in francese il numero 3",
+          "answer": "trois",
+          "topic": "Numeri in francese"
+        },
+        {
+          "id": "fra-l2-e7",
+          "type": "typing",
+          "question": "Scrivi in francese il numero 7",
+          "answer": "sept",
+          "topic": "Numeri in francese"
+        },
+        {
+          "id": "fra-l2-e8",
+          "type": "typing",
+          "question": "Scrivi in francese il numero 12",
+          "answer": "douze",
+          "topic": "Numeri in francese"
+        },
+        {
+          "id": "fra-l2-e9",
+          "type": "flashcard",
+          "front": "I numeri da 1 a 5 in francese",
+          "back": "un, deux, trois, quatre, cinq",
+          "topic": "Numeri in francese"
+        },
+        {
+          "id": "fra-l2-e10",
+          "type": "flashcard",
+          "front": "I numeri da 6 a 10 in francese",
+          "back": "six, sept, huit, neuf, dix",
+          "topic": "Numeri in francese"
+        }
+      ]
+    },
+    {
+      "id": "fra-l3",
+      "missionId": "fra-mission-3",
+      "title": "Les couleurs",
+      "icon": "🎨",
+      "objective": "Imparo i colori in francese",
+      "xp": 45,
+      "reward": { "stars": 15, "badge": "Artiste des couleurs" },
+      "exercises": [
+        {
+          "id": "fra-l3-e1",
+          "type": "quiz",
+          "question": "Come si dice 'rosso' in francese?",
+          "options": ["rouge", "bleu", "vert", "jaune"],
+          "correct": 0,
+          "topic": "Colori in francese"
+        },
+        {
+          "id": "fra-l3-e2",
+          "type": "quiz",
+          "question": "Cosa significa 'jaune' in italiano?",
+          "options": ["arancione", "giallo", "verde", "viola"],
+          "correct": 1,
+          "topic": "Colori in francese"
+        },
+        {
+          "id": "fra-l3-e3",
+          "type": "quiz",
+          "question": "Come si dice 'nero' in francese?",
+          "options": ["blanc", "gris", "noir", "rose"],
+          "correct": 2,
+          "topic": "Colori in francese"
+        },
+        {
+          "id": "fra-l3-e4",
+          "type": "quiz",
+          "question": "Come si dice 'blu' in francese?",
+          "options": ["rouge", "bleu", "vert", "violet"],
+          "correct": 1,
+          "topic": "Colori in francese"
+        },
+        {
+          "id": "fra-l3-e5",
+          "type": "typing",
+          "question": "Scrivi in francese: 'verde'",
+          "answer": "vert",
+          "topic": "Colori in francese"
+        },
+        {
+          "id": "fra-l3-e6",
+          "type": "typing",
+          "question": "Scrivi in francese: 'bianco'",
+          "answer": "blanc",
+          "topic": "Colori in francese"
+        },
+        {
+          "id": "fra-l3-e7",
+          "type": "typing",
+          "question": "Scrivi in francese: 'rosa'",
+          "answer": "rose",
+          "topic": "Colori in francese"
+        },
+        {
+          "id": "fra-l3-e8",
+          "type": "typing",
+          "question": "Scrivi in francese: 'arancione'",
+          "answer": "orange",
+          "topic": "Colori in francese"
+        },
+        {
+          "id": "fra-l3-e9",
+          "type": "flashcard",
+          "front": "I colori primari in francese",
+          "back": "rouge (rosso), bleu (blu), jaune (giallo)",
+          "topic": "Colori in francese"
+        },
+        {
+          "id": "fra-l3-e10",
+          "type": "flashcard",
+          "front": "Come si dice viola, grigio e marrone?",
+          "back": "viola = violet, grigio = gris, marrone = marron",
+          "topic": "Colori in francese"
+        }
+      ]
+    },
+    {
+      "id": "fra-l4",
+      "missionId": "fra-mission-4",
+      "title": "La famille",
+      "icon": "👨‍👩‍👧",
+      "objective": "Imparo i membri della famiglia in francese",
+      "xp": 50,
+      "reward": { "stars": 20, "badge": "En famille" },
+      "exercises": [
+        {
+          "id": "fra-l4-e1",
+          "type": "quiz",
+          "question": "Come si dice 'mamma' in francese?",
+          "options": ["papa", "maman", "frère", "sœur"],
+          "correct": 1,
+          "topic": "Famiglia in francese"
+        },
+        {
+          "id": "fra-l4-e2",
+          "type": "quiz",
+          "question": "Cosa significa 'grand-père' in italiano?",
+          "options": ["zio", "padre", "nonno", "fratello"],
+          "correct": 2,
+          "topic": "Famiglia in francese"
+        },
+        {
+          "id": "fra-l4-e3",
+          "type": "quiz",
+          "question": "Come si dice 'sorella' in francese?",
+          "options": ["frère", "sœur", "mère", "fille"],
+          "correct": 1,
+          "topic": "Famiglia in francese"
+        },
+        {
+          "id": "fra-l4-e4",
+          "type": "quiz",
+          "question": "Come si dice 'fratello' in francese?",
+          "options": ["fils", "frère", "cousin", "oncle"],
+          "correct": 1,
+          "topic": "Famiglia in francese"
+        },
+        {
+          "id": "fra-l4-e5",
+          "type": "typing",
+          "question": "Scrivi in francese: 'papà'",
+          "answer": "papa",
+          "topic": "Famiglia in francese"
+        },
+        {
+          "id": "fra-l4-e6",
+          "type": "typing",
+          "question": "Scrivi in francese: 'nonno'",
+          "answer": "grand-père",
+          "topic": "Famiglia in francese"
+        },
+        {
+          "id": "fra-l4-e7",
+          "type": "typing",
+          "question": "Scrivi in francese: 'nonna'",
+          "answer": "grand-mère",
+          "topic": "Famiglia in francese"
+        },
+        {
+          "id": "fra-l4-e8",
+          "type": "typing",
+          "question": "Scrivi in francese: 'madre'",
+          "answer": "mère",
+          "topic": "Famiglia in francese"
+        },
+        {
+          "id": "fra-l4-e9",
+          "type": "flashcard",
+          "front": "Come si dice 'figlio' e 'figlia' in francese?",
+          "back": "figlio = fils, figlia = fille",
+          "topic": "Famiglia in francese"
+        },
+        {
+          "id": "fra-l4-e10",
+          "type": "flashcard",
+          "front": "Come si dice 'zio' e 'zia' in francese?",
+          "back": "zio = oncle, zia = tante",
+          "topic": "Famiglia in francese"
+        }
+      ]
+    },
+    {
+      "id": "fra-l5",
+      "missionId": "fra-mission-5",
+      "title": "Les animaux",
+      "icon": "🐾",
+      "objective": "Imparo i nomi degli animali in francese",
+      "xp": 50,
+      "reward": { "stars": 20, "badge": "Petite naturaliste" },
+      "exercises": [
+        {
+          "id": "fra-l5-e1",
+          "type": "quiz",
+          "question": "Come si dice 'gatto' in francese?",
+          "options": ["chien", "chat", "lapin", "oiseau"],
+          "correct": 1,
+          "topic": "Animali in francese"
+        },
+        {
+          "id": "fra-l5-e2",
+          "type": "quiz",
+          "question": "Cosa significa 'cheval' in italiano?",
+          "options": ["mucca", "pecora", "cavallo", "maiale"],
+          "correct": 2,
+          "topic": "Animali in francese"
+        },
+        {
+          "id": "fra-l5-e3",
+          "type": "quiz",
+          "question": "Come si dice 'uccello' in francese?",
+          "options": ["poisson", "oiseau", "souris", "vache"],
+          "correct": 1,
+          "topic": "Animali in francese"
+        },
+        {
+          "id": "fra-l5-e4",
+          "type": "quiz",
+          "question": "Cosa significa 'lapin' in italiano?",
+          "options": ["lepre", "coniglio", "topo", "volpe"],
+          "correct": 1,
+          "topic": "Animali in francese"
+        },
+        {
+          "id": "fra-l5-e5",
+          "type": "typing",
+          "question": "Scrivi in francese: 'cane'",
+          "answer": "chien",
+          "topic": "Animali in francese"
+        },
+        {
+          "id": "fra-l5-e6",
+          "type": "typing",
+          "question": "Scrivi in francese: 'pesce'",
+          "answer": "poisson",
+          "topic": "Animali in francese"
+        },
+        {
+          "id": "fra-l5-e7",
+          "type": "typing",
+          "question": "Scrivi in francese: 'mucca'",
+          "answer": "vache",
+          "topic": "Animali in francese"
+        },
+        {
+          "id": "fra-l5-e8",
+          "type": "typing",
+          "question": "Scrivi in francese: 'topo'",
+          "answer": "souris",
+          "topic": "Animali in francese"
+        },
+        {
+          "id": "fra-l5-e9",
+          "type": "flashcard",
+          "front": "Come si dice 'gatto' e 'cane' in francese?",
+          "back": "gatto = chat, cane = chien",
+          "topic": "Animali in francese"
+        },
+        {
+          "id": "fra-l5-e10",
+          "type": "flashcard",
+          "front": "Come si dice 'cavallo', 'pecora' e 'maiale' in francese?",
+          "back": "cavallo = cheval, pecora = mouton, maiale = cochon",
+          "topic": "Animali in francese"
+        }
+      ]
+    }
+  ]
+}
